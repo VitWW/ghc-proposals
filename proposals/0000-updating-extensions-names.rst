@@ -137,7 +137,7 @@ Reasons for renaming
    have a description, which starts with "Allow ...",
    so the "allow" word is redundant here.
    
-   So, the name ``AmbiguousTypes`` is chosen.
+   So, **the name** ``AmbiguousTypes`` **is chosen.**
    
 #. Both ``DataKinds`` and ``TypeData`` have unclear meanings and
    they overlap a bit with each other.
@@ -145,18 +145,18 @@ Reasons for renaming
    
    ``DataKinds`` is about promotion ``data`` to kinds.
 
-   So, the name ``DataKindPromotions`` is chosen.
+   So, **the name** ``DataKindPromotions`` **is chosen.**
 
    ``TypeData`` is about declaration kinds the same way as ``data``.
 
-   So, the name ``DataLikeKindDecls`` is chosen.
+   So, **the name** ``DataLikeKindDecls`` **is chosen.**
 
 #. ``DefaultSignatures`` is not about signatures of ``default`` declaration.
    
    It is about default realization of class method, 
    with specific signatures, marked with ``default`` keyword.
 
-   So, the name ``DefaultedClassMethods`` is chosen.
+   So, **the name** ``DefaultedClassMethods`` **is chosen.**
 
 #. Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
    have tautological meanings and they overlap a bit with each other.
@@ -164,12 +164,12 @@ Reasons for renaming
    ``DuplicateRecordFields`` is about using duplicate record fields,
    which has different types.
 
-   So, the name ``HeteroTypedDuplicateFields`` is chosen.
+   So, **the name** ``HeteroTypedDuplicateFields`` **is chosen.**
 
    ``DisambiguateRecordFields`` is about limited use of duplicate record fields,
    which has same types.
 
-   So, the name ``HomoTypedDuplicateFields`` is chosen.
+   So, **the name** ``HomoTypedDuplicateFields`` **is chosen.**
 
 #. ``ExistentialQuantification`` is not about 
    existential quantifier ``exists a.`` / ``∃a.``.
@@ -177,7 +177,7 @@ Reasons for renaming
    It is about universal quantifier ``forall a.`` / ``∀a.`` , 
    which is used in existential role.
 
-   So, the name ``ExistentialForAll`` is chosen.
+   So, **the name** ``ExistentialForAll`` **is chosen.**
 
 #. ``ExtendedDefaultRules`` has relative name and unclear meaning. 
    Extended relative to what? And which Rules are mention here?
@@ -185,13 +185,13 @@ Reasons for renaming
    The extension is about Default Declarations, 
    which has liberal limitations relative to H98 limitations.
 
-   So, the name ``LiberalDefaultDecls`` is chosen.   
+   So, **the name** ``LiberalDefaultDecls`` **is chosen.**
 
 #. ``ForeignFunctionInterface`` is a good name.
    But similar extensions has abbreviation "FFI"
    in their names: ``InterruptibleFFI``, ``UnliftedFFITypes``
 
-   So, the name ``FFI`` is chosen. 
+   So, **the name** ``FFI`` **is chosen.**
 
 #. ``ExtendedLiterals`` has a relative name. 
    Extended relative to what?
@@ -199,13 +199,13 @@ Reasons for renaming
    It is about Literals with suffixes, 
    which specifies the type and a bit-size of literals.
 
-   So, the name ``SuffixedLiterals`` is chosen. 
+   So, **the name** ``SuffixedLiterals`` **is chosen.**
 
 #. ``FunctionalDependencies`` is a good name.
    But there are exists already an extension ``TypeFamilyDependencies``,
    and we need to clarify which dependencies are meant.
 
-   So, the name ``ClassFunDependencies`` is chosen. 
+   So, **the name** ``ClassFunDependencies`` **is chosen.**
 
 #. ``ImplicitParams`` has very broken terminology.
    And extension is not about implicit rules.
@@ -216,7 +216,7 @@ Reasons for renaming
    But also such functions could be explicitly defined, shadowed and
    used as arguments.
    
-   So, the name ``InvasiveParams`` is chosen.
+   So, **the name** ``InvasiveParams`` **is chosen.**
 
 #. ``ImplicitStagePersistence`` has very broken terminology.
    In the extension there is levels and stages.
@@ -231,7 +231,7 @@ Reasons for renaming
    The extension is about path-based persistence of stage,
    which looks like mixing levels (separately positive ones and negative ones).
 
-   So, the name ``ImplicitMixedLevelsPersistence`` is chosen.   
+   So, **the name** ``ImplicitMixedLevelsPersistence`` **is chosen.**
 
 #. ``ImportShadowing`` is a partial name.
    It is about Imports and about Shadowing,
@@ -240,14 +240,14 @@ Reasons for renaming
    It is about implicit rules, 
    which forcefully makes names from imports shadow-able.
 
-   So, the name ``ImplicitShadowableImport`` is chosen. 
+   So, **the name** ``ImplicitShadowableImport`` **is chosen.**
   
 #. ``InstanceSigs`` is not about 
    signatures of instances.
    
    It is about allowing explicit signatures for methods inside instances.
 
-   So, the name ``InstanceMethodSignatures`` is chosen.
+   So, **the name** ``InstanceMethodSignatures`` **is chosen.**
 
 #. ``KindSignatures`` is not about 
    signatures of kinds.
@@ -255,14 +255,14 @@ Reasons for renaming
    It is about allowing kind annotations for 
    some type parameters and arguments.
 
-   So, the name ``KindAnnotations`` is chosen.
+   So, **the name** ``KindAnnotations`` **is chosen.**
 
 #. ``LinearTypes`` is not about 
    linear types.
    
    It is about linear consumption of functional parameters.
 
-   So, the name ``LinearConsumption`` is chosen.
+   So, **the name** ``LinearConsumption`` **is chosen.**
    
 #. Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
    have unclear meanings and
@@ -272,12 +272,12 @@ Reasons for renaming
    
    ``OverloadedRecordDot`` is about using a tight dot as a record selector.
 
-   So, the name ``RecordDotSelector`` is chosen.
+   So, **the name** ``RecordDotSelector`` **is chosen.**
 
    ``OverloadedRecordUpdate`` is about using a tight dot 
    as a record field selector for updating.
 
-   So, the name ``FieldUpdateDotSelector`` is chosen.
+   So, **the name** ``FieldUpdateDotSelector`` **is chosen.**
    
 #. ``MeaningfulMainReturn`` has a relative name. 
    How meaningful?
@@ -285,7 +285,7 @@ Reasons for renaming
    It is about action after finishing the ``main`` function, 
    which terminates evaluation with the exit code.
 
-   So, the name ``ExitCodedMainReturn`` is chosen. 
+   So, **the name** ``ExitCodedMainReturn`` **is chosen.**
 
 #. ``PatternSynonyms`` has very broken terminology.
    It is not about synonyms of patterns.
@@ -293,7 +293,7 @@ Reasons for renaming
    It is about patterns, usually form data constructors, 
    which looks like data constructors.
 
-   So, the name ``DataLikePatterns`` is chosen. 
+   So, **the name** ``DataLikePatterns`` **is chosen.**
 
 #. ``RebindableSyntax`` is not about 
    syntax. And it is unclear which specific binding it means.
@@ -301,7 +301,7 @@ Reasons for renaming
    It is about implicit rules,
    which un-qualify overloading function names from Prelude.
 
-   So, the name ``ImplicitUnPreludedOverloading`` is chosen.
+   So, **the name** ``ImplicitUnPreludedOverloading`` **is chosen.**
   
 #. ``RequiredTypeArguments`` is not about 
    arguments.
@@ -321,7 +321,7 @@ Reasons for renaming
    Extension is about parameters,
    which could be a requested type.
 
-   So, the name ``RequiredTypeParameters`` is chosen.
+   So, **the name** ``RequiredTypeParameters`` **is chosen.**
    
    (see Alternative)
 
@@ -335,21 +335,21 @@ Reasons for renaming
    unrelated to ``Strict*`` extensions.
    It marks values, which should be evaluated strictly.
 
-   So, the name ``StrictPatterns`` is chosen.
+   So, **the name** ``StrictPatterns`` **is chosen.**
    
    ``Strict`` is about implicit strict function parameters.
 
-   So, the name ``ImplicitStrictParameters`` is chosen.
+   So, **the name** ``ImplicitStrictParameters`` **is chosen.**
 
    ``StrictData`` is about implicit strict data fields.
 
-   So, the name ``ImplicitStrictDataFields`` is chosen.
+   So, **the name** ``ImplicitStrictDataFields`` **is chosen.**
 
    ``LazyFieldAnnotations`` is a good name, but it looks 
    unrelated to ``StrictData`` extensions.
    It marks data fields, which should be evaluated lazyly.
 
-   So, the name ``ExplicitLazyDataFields`` is chosen.
+   So, **the name** ``ExplicitLazyDataFields`` **is chosen.**
 	
 #. ``TransformListComp`` has a relative name. 
    How list comprehensions are transformed?
@@ -357,7 +357,7 @@ Reasons for renaming
    It is about adding a special syntax inside the list comprehensions,
    which looks like a SQL syntax.
 
-   So, the name ``SQLSyntaxListComp`` is chosen.
+   So, **the name** ``SQLSyntaxListComp`` **is chosen.**
  
 #. Both ``TypeAbstractions`` and ``TypeApplications`` 
    have unclear meanings and
@@ -367,12 +367,12 @@ Reasons for renaming
    ``TypeAbstractions`` is about explicit writing types 
    as function parameters.
 
-   So, the name ``ExplicitTypeParemeters`` is chosen.
+   So, **the name** ``ExplicitTypeParemeters`` **is chosen.**
 
    ``TypeApplications``  is about explicit writing types 
    as function arguments.
 
-   So, the name ``ExplicitTypeArguments`` is chosen. 
+   So, **the name** ``ExplicitTypeArguments`` **is chosen.**
 
 #. ``TypeSynonymInstances`` has multiple meanings
    and it is unclear which meaning is the right one:
@@ -387,7 +387,7 @@ Reasons for renaming
    
    Extension is about using type synonyms in instances.
 
-   So, the name ``InstancesUseTypeSynonyms`` is chosen.
+   So, **the name** ``InstancesUseTypeSynonyms`` **is chosen.**
    
 
 Examples
