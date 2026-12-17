@@ -1,0 +1,427 @@
+Updating Extensions Names
+============================
+
+.. author:: Viktor WW
+.. date-accepted:: 
+.. ticket-url:: 
+.. implemented:: 
+.. highlight:: haskell
+.. header:: This proposal is `discussed at this pull request <https://github.com/ghc-proposals/ghc-proposals/pull/790>`_.
+.. sectnum::
+.. contents::
+
+We propose to update Extensions Names - add new more meaningful ones,
+and make the current ones as a synonyms.
+
+Motivation
+----------
+
+The new anniversary 10th version of GHC becomes avaible.
+
+So, it is a right time to update Extensions Names!
+
+GHC supports 136 extensions (which are described in 
+` Overview of all language extensions
+<https://downloads.haskell.org/ghc/latest/docs/users_guide/exts/table.html>`_ )
+
+Additional 6 extensions are alredy accepted, but not implemented yet:
+
+- ``ExtraCommas``
+- ``ImportShadowing``
+- ``LazyFieldAnnotations``
+- ``MeaningfulMainReturn``
+- ``QualifiedStrings``
+- ``StringInterpolation``
+
+Some extensions names are meaningful!
+If someone awakes ma at 3 AM and ask me what extension ``ApplicativeDo`` means,
+I reply that it is allowing a ``do`` syntax for ``Applicative``, not for ``Monad``.
+
+Some extensions names are meaningless!
+If someone awakes ma at 3 AM and ask me what extension ``TypeAbstractions`` means,
+I reply that it is "some abstraction" over type, so maybe this is about **Kinds**.
+And what about ``TransformListComp`` ?
+
+Some extensions names are duplicated!
+What is the difference between ``DisambiguateRecordFields`` and ``DuplicateRecordFields``?
+
+Some extensions names has wrong terminology, which pollute all the documentation!
+Types are not linear in ``LinearTypes`` extension!
+There is not about existential quantifier ``exists a.`` / ``∃a.`` in ``ExistentialQuantification`` extension!
+And it is not about synonyms of patterns in ``PatternSynonyms`` extension.
+
+Most people just use mnemonics to remember all the names of extensions.
+But it is too many of them now to remember well every name.
+
+The right time is come to make all names of extensions meaningful!
+
+Even this proposal looks controversial, but it is quite minimalistic.
+
+
+Proposed Change Specification
+-----------------------------
+
+We introduce new extensions names and make the current ones as synonyms.
+
+Reasons why the name is changed and why a new specific one name is chosen 
+are described further.
+
+===========================  ==================================
+Current Extension name       New Extension name 
+===========================  ==================================
+AllowAmbiguousTypes          AmbiguousTypes
+BangPatterns                 StrictPatterns
+DataKinds                    DataKindPromotions
+DefaultSignatures            DefaultedClassMethods
+DisambiguateRecordFields     HomoTypedDuplicateFields
+DuplicateRecordFields        HeteroTypedDuplicateFields
+ExistentialQuantification    ExistentialForAll
+ExtendedDefaultRules         LiberalDefaultDecls
+ExtendedLiterals             SuffixedLiterals
+ForeignFunctionInterface     FFI
+FunctionalDependencies       ClassFunDependencies
+ImplicitParams               InvasiveParams
+ImplicitStagePersistence     ImplicitMixedLevelsPersistence
+ImportShadowing              ImplicitShadowableImport
+InstanceSigs                 InstanceMethodSignatures
+KindSignatures               KindAnnotations
+LinearTypes                  LinearConsumption
+OverloadedRecordDot          RecordDotSelector
+OverloadedRecordUpdate       FieldUpdateDotSelector
+MeaningfulMainReturn         ExitCodedMainReturn
+PatternSynonyms              DataLikePatterns
+RebindableSyntax             ImplicitUnPreludedOverloading
+RequiredTypeArguments        RequiredTypeParameters
+Strict                       ImplicitStrictParameters
+StrictData                   ImplicitStrictDataFields
+TransformListComp            SQLSyntaxListComp
+TypeAbstractions             ExplicitTypeParemeters
+TypeApplications             ExplicitTypeArguments
+TypeData                     DataLikeKindDecls
+TypeSynonymInstances         InstancesUseTypeSynonyms
+===========================  ==================================
+
+Lightweight changes in GHC
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In fresh implemented or non-implemented yet extensions
+old names are replaced with new ones without synonym.
+
+But what to do with stable long supported names?
+
+Not everyone knows, but ``GeneralizedNewtypeDeriving`` extension 
+has no one, but two names:
+
+- US-spelling with "Z" ``GeneralizedNewtypeDeriving`` since GHC 6.8.1.
+- British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
+
+This is because the British variant is not an additional extension, but
+US variant language extension has a synonym: British one.
+
+Adding a synonym - it is literally just 1 line of code in GHC.
+
+This proposal suggest to add extension synonyms to current names.
+
+And for GHC 10.+ versions in Stage 2 names will be swapped,
+old names will become synonyms to new ones.
+
+The only place in documentation where old names are used - 
+in the description of such extension as a synonym.
+
+Reasons for renaming
+~~~~~~~~~~~~~~~~~~~~~~
+
+#. ``AllowAmbiguousTypes`` 
+   Most of extensions 
+   have a description, which starts with "Allow ...",
+   so the "allow" word is redundant here.
+   
+   So, the name ``AmbiguousTypes`` is chosen.
+   
+#. Both ``DataKinds`` and ``TypeData`` have unclear meanings and
+   they overlap a bit with each other.
+   They also looks unrelated.
+   
+   ``DataKinds`` is about promotion ``data`` to kinds.
+   So, the name ``DataKindPromotions`` is chosen.
+
+   ``TypeData`` is about declaration kinds the same way as ``data``.
+   So, the name ``DataLikeKindDecls`` is chosen.
+
+#. ``DefaultSignatures`` is not about signatures of ``default`` declaration.
+   
+   It is about default realization of class method, 
+   with specific signatures, marked with ``default`` keyword.
+   So, the name ``DefaultedClassMethods`` is chosen.
+
+#. Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
+   have tautological meanings and they overlap a bit with each other.
+   
+   ``DuplicateRecordFields`` is about using duplicate record fields,
+   which has different types.
+   So, the name ``HeteroTypedDuplicateFields`` is chosen.
+
+   ``DisambiguateRecordFields``is about limited use of duplicate record fields,
+   which has same types.
+   So, the name ``HomoTypedDuplicateFields`` is chosen.
+
+#. ``ExistentialQuantification`` is not about 
+   existential quantifier ``exists a.`` / ``∃a.``.
+   
+   It is about universal quantifier ``forall a.`` / ``∀a.`` , 
+   which is used in existential role.
+   So, the name ``ExistentialForAll`` is chosen.
+
+#. ``ExtendedDefaultRules`` has relative name and unclear meaning. 
+   Extended relative to what? And which Rules are mention here?
+   
+   The extension is about Default Declarations, 
+   which has liberal limitations relative to H98 limitations.
+   So, the name ``LiberalDefaultDecls`` is chosen.   
+
+#. ``ForeignFunctionInterface`` is a good name.
+   But similar extensions has abbreviation "FFI"
+   in their names: ``InterruptibleFFI``, ``UnliftedFFITypes``
+
+   So, the name ``FFI`` is chosen. 
+
+#. ``ExtendedLiterals`` has a relative name. 
+   Extended relative to what?
+   
+   It is about Literals with suffixes, 
+   which specifies the type and a bit-size of literals.
+   So, the name ``SuffixedLiterals`` is chosen. 
+
+#. ``FunctionalDependencies`` is a good name.
+   But there are exists already an extension ``TypeFamilyDependencies``,
+   and we need to clarify which dependencies are meant.
+
+   So, the name ``ClassFunDependencies`` is chosen. 
+
+#. ``ImplicitParams`` has very broken terminology.
+   And extension is not about implicit rules.
+   
+   It is about special marked functions, which we call "invasive".
+   Such functions could be explicitly or implicitly contexted.
+   Being contexted, such invasive functions are used as implicit parameters.
+   But also such functions could be explicitly defined, shadowed and
+   used as arguments.
+   
+   So, the name ``InvasiveParams`` is chosen.
+
+#. ``ImplicitStagePersistence`` has very broken terminology.
+   In the extension there is levels and stages.
+   There is also a persistence, which is (?)always
+   cross-staged:  path-based and serialization-based.
+   
+   Which one is for this extension? For path-based persistence!
+   
+   Also this extension looks unrelated to 
+   ``ExplicitLevelImports`` extension.
+   
+   The extension is about path-based persistence of stage,
+   which looks like mixing levels (separately positive ones and negative ones).
+   So, the name ``ImplicitMixedLevelsPersistence`` is chosen.   
+
+#. ``ImportShadowing`` is a partial name.
+   It is about Imports and about Shadowing,
+   but it is not about allowing them.
+ 
+   It is about implicit rules, 
+   which forcefully makes names from imports shadow-able.
+   So, the name ``ImplicitShadowableImport`` is chosen. 
+  
+#. ``InstanceSigs`` is not about 
+   signatures of instances.
+   
+   It is about allowing explicit signatures for methods inside instances.
+   So, the name ``InstanceMethodSignatures`` is chosen.
+
+#. ``KindSignatures`` is not about 
+   signatures of kinds.
+   
+   It is about allowing kind annotations for 
+   some type parameters and arguments.
+   So, the name ``KindAnnotations`` is chosen.
+
+#. ``LinearTypes`` is not about 
+   linear types.
+   
+   It is about linear consumption of functional parameters.
+   So, the name ``LinearConsumption`` is chosen.
+   
+#. Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
+   have unclear meanings and
+   they overlap a bit with each other.
+   Additionally, they have nothing common with "overloading",
+   like ``OverloadedStrings``, ``OverloadedLists`` and ``OverloadedLabels``.
+   
+   ``OverloadedRecordDot`` is about using a tight dot as a record selector.
+   So, the name ``RecordDotSelector`` is chosen.
+
+   ``OverloadedRecordUpdate`` is about using a tight dot 
+   as a record field selector for updating.
+   So, the name ``FieldUpdateDotSelector`` is chosen.
+   
+#. ``MeaningfulMainReturn`` has a relative name. 
+   How meaningful?
+   
+   It is about action after finishing the ``main`` function, 
+   which terminates evaluation with the exit code.
+   So, the name ``ExitCodedMainReturn`` is chosen. 
+
+#. ``PatternSynonyms`` has very broken terminology.
+   It is not about synonyms of patterns.
+   
+   It is about patterns, usually form data constructors, 
+   which looks like data constructors.
+   So, the name ``DataLikePatterns`` is chosen. 
+
+#. ``RebindableSyntax`` is not about 
+   syntax. And it is unclear which specific binding it means.
+   
+   It is about implicit rules,
+   which un-qualify overloading function names from Prelude.
+   So, the name ``ImplicitUnPreludedOverloading`` is chosen.
+  
+#. ``RequiredTypeArguments`` is not about 
+   arguments.
+   ::
+   
+      --  ---------- parameters
+	  --  v v v
+	  foo x y z = bar x y z
+	  --              ^ ^ ^
+	  --  arguments -------
+	  
+   A mnemonic says "(P)Parameters are for (P)Placeholders, 
+   (A)Arguments are for (A)Actual use."
+   
+   Extension is about parameters,
+   which could be a requested type.
+   So, the name ``RequiredTypeParameters`` is chosen.
+   
+   (see Alternative)
+
+#. Both ``Strict`` and ``StrictData`` 
+   have wrong meanings.
+   ``Strict`` is not about allowing strict evaluation.
+   But ``BangPatterns`` force it!
+   And ``StrictData`` is not about data.
+   
+   ``BangPatterns`` is a good name, but it looks 
+   unrelated to ``Strict*`` extensions.
+   It marks values, which should be evaluated strictly.
+   So, the name ``StrictPatterns`` is chosen.
+   
+   ``Strict`` is about implicit strict function parameters.
+   So, the name ``ImplicitStrictParameters`` is chosen.
+
+   ``StrictData`` is about implicit strict data fields.
+   So, the name ``ImplicitStrictDataFields`` is chosen. 	
+	
+#. ``TransformListComp`` has a relative name. 
+   How list comprehensions are transformed?
+   
+   It is about adding a special syntax inside the list comprehensions,
+   which looks like a SQL syntax.
+   So, the name ``SQLSyntaxListComp`` is chosen.
+ 
+#. Both ``TypeAbstractions`` and ``TypeApplications`` 
+   have unclear meanings and
+   they overlap a bit with each other.
+   Additionally, it is unclear what "abstractions" means.
+   
+   ``TypeAbstractions`` is about explicit writing types 
+   as function parameters.
+   So, the name ``ExplicitTypeParemeters`` is chosen.
+
+   ``TypeApplications``  is about explicit writing types 
+   as function arguments.
+   So, the name ``ExplicitTypeArguments`` is chosen. 
+
+#. ``TypeSynonymInstances`` has multiple meanings
+   and it is unclear which meaning is the right one:
+   either about typing synonym of instances or 
+   about instances with synonym of types property 
+   or something else.
+   
+   Additionally, they have a name which is similar to
+   other extensions, which have nothing common with "overloading",
+   like ``UndecidableInstances``, ``FlexibleInstances`` 
+   or ``IncoherentInstances``, ``OverlappingInstances``.
+   
+   Extension is about using type synonyms in instances.
+   So, the name ``InstancesUseTypeSynonyms`` is chosen.
+   
+
+Examples
+--------
+
+This extension allows writing more meaningful extension names in
+LANGUAGE pragma.
+::
+
+    {-# LANGUGE FFI #-}
+    {-# LANGUGE ExistentialForAll      #-}
+    {-# LANGUGE ExplicitTypeParemeters #-}
+    {-# LANGUGE ExplicitTypeArguments  #-}
+    {-# LANGUGE DataLikeKindDecls      #-}
+    {-# LANGUGE RequiredTypeParameters #-}
+	
+	main :: IO ()
+	main = pure ()
+
+
+Costs and Drawbacks
+-------------------
+
+We expect the implementation and maintenance costs
+has low difficulty.
+
+Additional cost is to change the documentation.
+
+
+Backward Compatibility
+----------------------
+
+No breakage, as the new syntax is only enabled with the extension.
+
+
+Alternatives
+------------
+
+The primary alternative is "status quo".
+
+Alternative names for extensions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Some additional extensions names could be renamed too.
+
+Some extensions names are good enough and should not be renamed.
+
+Some extensions names could be renamed to another names, than that proposed ones.
+
+For example:
+
+- ``DelegatedTypeParameters`` is a better name then a ``RequiredTypeParameters``,
+  but it requires to change the terminology
+
+Unresolved Questions
+--------------------
+
+None.
+
+
+Implementation Plan
+-------------------
+
+Unclear. The author cannot implement this proposal.
+
+
+Acknowledgments
+---------------
+
+
+Endorsements
+-------------
