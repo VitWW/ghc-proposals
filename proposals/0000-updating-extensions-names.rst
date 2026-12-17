@@ -132,7 +132,7 @@ in the description of such extension as a synonym.
 Reasons for renaming
 ~~~~~~~~~~~~~~~~~~~~~~
 
-#. ``AllowAmbiguousTypes``
+#. *Current name:* ``AllowAmbiguousTypes``
 
    Most of extensions 
    have a description, which starts with "Allow ...",
@@ -140,7 +140,7 @@ Reasons for renaming
    
    So, **the name** ``AmbiguousTypes`` **is chosen.**
    
-#. ``DataKinds`` and ``TypeData``
+#. *Current names:* ``DataKinds`` and ``TypeData``
 
    Both ``DataKinds`` and ``TypeData`` have unclear meanings and
    they overlap a bit with each other.
@@ -154,7 +154,7 @@ Reasons for renaming
 
    So, **the name** ``DataLikeKindDecls`` **is chosen.**
 
-#. ``DefaultSignatures``
+#. *Current name:* ``DefaultSignatures``
 
    It is not about signatures of ``default`` declaration.
    
@@ -163,7 +163,7 @@ Reasons for renaming
 
    So, **the name** ``DefaultedClassMethods`` **is chosen.**
 
-#. ``DuplicateRecordFields`` and ``DisambiguateRecordFields``
+#. *Current names:* ``DuplicateRecordFields`` and ``DisambiguateRecordFields``
 
    Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
    have tautological meanings and they overlap a bit with each other.
@@ -178,7 +178,7 @@ Reasons for renaming
 
    So, **the name** ``HomoTypedDuplicateFields`` **is chosen.**
 
-#. ``ExistentialQuantification``
+#. *Current name:* ``ExistentialQuantification``
 
    It is not about 
    existential quantifier ``exists a.`` / ``∃a.``.
@@ -188,7 +188,7 @@ Reasons for renaming
 
    So, **the name** ``ExistentialForAll`` **is chosen.**
 
-#. ``ExtendedDefaultRules`` 
+#. *Current name:* ``ExtendedDefaultRules`` 
 
    It has relative name and unclear meaning. 
    Extended relative to what? And which Rules are mention here?
@@ -198,7 +198,7 @@ Reasons for renaming
 
    So, **the name** ``LiberalDefaultDecls`` **is chosen.**
 
-#. ``ForeignFunctionInterface`` 
+#. *Current name:* ``ForeignFunctionInterface`` 
 
    It is a good name.
    But similar extensions has abbreviation "FFI"
@@ -206,7 +206,7 @@ Reasons for renaming
 
    So, **the name** ``FFI`` **is chosen.**
 
-#. ``ExtendedLiterals`` 
+#. *Current name:* ``ExtendedLiterals`` 
 
    It has a relative name. 
    Extended relative to what?
@@ -216,7 +216,7 @@ Reasons for renaming
 
    So, **the name** ``SuffixedLiterals`` **is chosen.**
 
-#. ``FunctionalDependencies`` 
+#. *Current name:* ``FunctionalDependencies`` 
 
    It is a good name.
    But there are exists already an extension ``TypeFamilyDependencies``,
@@ -224,7 +224,7 @@ Reasons for renaming
 
    So, **the name** ``ClassFunDependencies`` **is chosen.**
 
-#. ``ImplicitParams`` 
+#. *Current name:* ``ImplicitParams`` 
 
    It has very broken terminology.
    And extension is not about implicit rules.
@@ -237,7 +237,7 @@ Reasons for renaming
    
    So, **the name** ``InvasiveParams`` **is chosen.**
 
-#. ``ImplicitStagePersistence`` 
+#. *Current name:* ``ImplicitStagePersistence`` 
 
    It has very broken terminology.
    In the extension there is levels and stages.
@@ -254,7 +254,7 @@ Reasons for renaming
 
    So, **the name** ``ImplicitMixedLevelsPersistence`` **is chosen.**
 
-#. ``ImportShadowing`` 
+#. *Current name:* ``ImportShadowing`` 
 
    It is a partial name.
    It is about Imports and about Shadowing,
@@ -265,7 +265,7 @@ Reasons for renaming
 
    So, **the name** ``ImplicitShadowableImport`` **is chosen.**
   
-#. ``InstanceSigs`` 
+#. *Current name:* ``InstanceSigs`` 
 
    It is not about 
    signatures of instances.
@@ -274,7 +274,7 @@ Reasons for renaming
 
    So, **the name** ``InstanceMethodSignatures`` **is chosen.**
 
-#. ``KindSignatures`` 
+#. *Current name:* ``KindSignatures`` 
 
    It is not about 
    signatures of kinds.
@@ -284,7 +284,7 @@ Reasons for renaming
 
    So, **the name** ``KindAnnotations`` **is chosen.**
 
-#. ``LinearTypes`` 
+#. *Current name:* ``LinearTypes`` 
 
    It is not about linear types.
    
@@ -292,7 +292,7 @@ Reasons for renaming
 
    So, **the name** ``LinearConsumption`` **is chosen.**
    
-#. ``OverloadedRecordDot`` and ``OverloadedRecordUpdate``
+#. *Current names:* ``OverloadedRecordDot`` and ``OverloadedRecordUpdate``
 
    Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
    have unclear meanings and
@@ -309,7 +309,7 @@ Reasons for renaming
 
    So, **the name** ``FieldUpdateDotSelector`` **is chosen.**
    
-#. ``MeaningfulMainReturn`` 
+#. *Current name:* ``MeaningfulMainReturn`` 
 
    It has a relative name. How meaningful?
    
@@ -318,7 +318,7 @@ Reasons for renaming
 
    So, **the name** ``ExitCodedMainReturn`` **is chosen.**
 
-#. ``PatternSynonyms`` 
+#. *Current name:* ``PatternSynonyms`` 
 
    It has very broken terminology.
    It is not about synonyms of patterns.
@@ -328,7 +328,7 @@ Reasons for renaming
 
    So, **the name** ``DataLikePatterns`` **is chosen.**
 
-#. ``RebindableSyntax`` 
+#. *Current name:* ``RebindableSyntax`` 
 
    It is not about syntax. 
    And it is unclear which specific binding it means.
@@ -338,7 +338,7 @@ Reasons for renaming
 
    So, **the name** ``ImplicitUnPreludedOverloading`` **is chosen.**
   
-#. ``RequiredTypeArguments`` 
+#. *Current name:* ``RequiredTypeArguments`` 
 
    It is not about arguments.  ::
    
@@ -360,7 +360,7 @@ Reasons for renaming
    
    (see Alternative)
 
-#. ``BangPatterns``, ``Strict``, ``StrictData`` and ``LazyFieldAnnotations``
+#. *Current names:* ``BangPatterns``, ``Strict``, ``StrictData`` and ``LazyFieldAnnotations``
 
    Both ``Strict`` and ``StrictData`` 
    have wrong meanings.
@@ -388,7 +388,7 @@ Reasons for renaming
 
    So, **the name** ``ExplicitLazyDataFields`` **is chosen.**
 	
-#. ``TransformListComp`` 
+#. *Current name:* ``TransformListComp`` 
 
    It has a relative name. 
    How list comprehensions are transformed?
@@ -398,7 +398,7 @@ Reasons for renaming
 
    So, **the name** ``SQLSyntaxListComp`` **is chosen.**
  
-#. ``TypeAbstractions`` and ``TypeApplications``
+#. *Current names:* ``TypeAbstractions`` and ``TypeApplications``
 
    Both ``TypeAbstractions`` and ``TypeApplications`` 
    have unclear meanings and
@@ -415,7 +415,7 @@ Reasons for renaming
 
    So, **the name** ``ExplicitTypeArguments`` **is chosen.**
 
-#. ``TypeSynonymInstances`` 
+#. *Current name:* ``TypeSynonymInstances`` 
 
    It has multiple meanings
    and it is unclear which meaning is the right one:
