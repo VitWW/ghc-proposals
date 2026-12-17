@@ -132,14 +132,17 @@ in the description of such extension as a synonym.
 Reasons for renaming
 ~~~~~~~~~~~~~~~~~~~~~~
 
-#. ``AllowAmbiguousTypes`` 
+#. ``AllowAmbiguousTypes``
+
    Most of extensions 
    have a description, which starts with "Allow ...",
    so the "allow" word is redundant here.
    
    So, **the name** ``AmbiguousTypes`` **is chosen.**
    
-#. Both ``DataKinds`` and ``TypeData`` have unclear meanings and
+#. ``DataKinds`` and ``TypeData``
+
+   Both ``DataKinds`` and ``TypeData`` have unclear meanings and
    they overlap a bit with each other.
    They also looks unrelated.
    
@@ -151,14 +154,18 @@ Reasons for renaming
 
    So, **the name** ``DataLikeKindDecls`` **is chosen.**
 
-#. ``DefaultSignatures`` is not about signatures of ``default`` declaration.
+#. ``DefaultSignatures``
+
+   It is not about signatures of ``default`` declaration.
    
    It is about default realization of class method, 
    with specific signatures, marked with ``default`` keyword.
 
    So, **the name** ``DefaultedClassMethods`` **is chosen.**
 
-#. Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
+#. ``DuplicateRecordFields`` and ``DisambiguateRecordFields``
+
+   Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
    have tautological meanings and they overlap a bit with each other.
    
    ``DuplicateRecordFields`` is about using duplicate record fields,
@@ -171,7 +178,9 @@ Reasons for renaming
 
    So, **the name** ``HomoTypedDuplicateFields`` **is chosen.**
 
-#. ``ExistentialQuantification`` is not about 
+#. ``ExistentialQuantification``
+
+   It is not about 
    existential quantifier ``exists a.`` / ``∃a.``.
    
    It is about universal quantifier ``forall a.`` / ``∀a.`` , 
@@ -179,7 +188,9 @@ Reasons for renaming
 
    So, **the name** ``ExistentialForAll`` **is chosen.**
 
-#. ``ExtendedDefaultRules`` has relative name and unclear meaning. 
+#. ``ExtendedDefaultRules`` 
+
+   It has relative name and unclear meaning. 
    Extended relative to what? And which Rules are mention here?
    
    The extension is about Default Declarations, 
@@ -187,13 +198,17 @@ Reasons for renaming
 
    So, **the name** ``LiberalDefaultDecls`` **is chosen.**
 
-#. ``ForeignFunctionInterface`` is a good name.
+#. ``ForeignFunctionInterface`` 
+
+   It is a good name.
    But similar extensions has abbreviation "FFI"
    in their names: ``InterruptibleFFI``, ``UnliftedFFITypes``
 
    So, **the name** ``FFI`` **is chosen.**
 
-#. ``ExtendedLiterals`` has a relative name. 
+#. ``ExtendedLiterals`` 
+
+   It has a relative name. 
    Extended relative to what?
    
    It is about Literals with suffixes, 
@@ -201,13 +216,17 @@ Reasons for renaming
 
    So, **the name** ``SuffixedLiterals`` **is chosen.**
 
-#. ``FunctionalDependencies`` is a good name.
+#. ``FunctionalDependencies`` 
+
+   It is a good name.
    But there are exists already an extension ``TypeFamilyDependencies``,
    and we need to clarify which dependencies are meant.
 
    So, **the name** ``ClassFunDependencies`` **is chosen.**
 
-#. ``ImplicitParams`` has very broken terminology.
+#. ``ImplicitParams`` 
+
+   It has very broken terminology.
    And extension is not about implicit rules.
    
    It is about special marked functions, which we call "invasive".
@@ -218,7 +237,9 @@ Reasons for renaming
    
    So, **the name** ``InvasiveParams`` **is chosen.**
 
-#. ``ImplicitStagePersistence`` has very broken terminology.
+#. ``ImplicitStagePersistence`` 
+
+   It has very broken terminology.
    In the extension there is levels and stages.
    There is also a persistence, which is (?)always
    cross-staged:  path-based and serialization-based.
@@ -233,7 +254,9 @@ Reasons for renaming
 
    So, **the name** ``ImplicitMixedLevelsPersistence`` **is chosen.**
 
-#. ``ImportShadowing`` is a partial name.
+#. ``ImportShadowing`` 
+
+   It is a partial name.
    It is about Imports and about Shadowing,
    but it is not about allowing them.
  
@@ -242,14 +265,18 @@ Reasons for renaming
 
    So, **the name** ``ImplicitShadowableImport`` **is chosen.**
   
-#. ``InstanceSigs`` is not about 
+#. ``InstanceSigs`` 
+
+   It is not about 
    signatures of instances.
    
    It is about allowing explicit signatures for methods inside instances.
 
    So, **the name** ``InstanceMethodSignatures`` **is chosen.**
 
-#. ``KindSignatures`` is not about 
+#. ``KindSignatures`` 
+
+   It is not about 
    signatures of kinds.
    
    It is about allowing kind annotations for 
@@ -257,14 +284,17 @@ Reasons for renaming
 
    So, **the name** ``KindAnnotations`` **is chosen.**
 
-#. ``LinearTypes`` is not about 
-   linear types.
+#. ``LinearTypes`` 
+
+   It is not about linear types.
    
    It is about linear consumption of functional parameters.
 
    So, **the name** ``LinearConsumption`` **is chosen.**
    
-#. Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
+#. ``OverloadedRecordDot`` and ``OverloadedRecordUpdate``
+
+   Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
    have unclear meanings and
    they overlap a bit with each other.
    Additionally, they have nothing common with "overloading",
@@ -279,15 +309,18 @@ Reasons for renaming
 
    So, **the name** ``FieldUpdateDotSelector`` **is chosen.**
    
-#. ``MeaningfulMainReturn`` has a relative name. 
-   How meaningful?
+#. ``MeaningfulMainReturn`` 
+
+   It has a relative name. How meaningful?
    
    It is about action after finishing the ``main`` function, 
    which terminates evaluation with the exit code.
 
    So, **the name** ``ExitCodedMainReturn`` **is chosen.**
 
-#. ``PatternSynonyms`` has very broken terminology.
+#. ``PatternSynonyms`` 
+
+   It has very broken terminology.
    It is not about synonyms of patterns.
    
    It is about patterns, usually form data constructors, 
@@ -295,17 +328,19 @@ Reasons for renaming
 
    So, **the name** ``DataLikePatterns`` **is chosen.**
 
-#. ``RebindableSyntax`` is not about 
-   syntax. And it is unclear which specific binding it means.
+#. ``RebindableSyntax`` 
+
+   It is not about syntax. 
+   And it is unclear which specific binding it means.
    
    It is about implicit rules,
    which un-qualify overloading function names from Prelude.
 
    So, **the name** ``ImplicitUnPreludedOverloading`` **is chosen.**
   
-#. ``RequiredTypeArguments`` is not about 
-   arguments.
-   ::
+#. ``RequiredTypeArguments`` 
+
+   It is not about arguments.  ::
    
       --  parameters
       --  | | |
@@ -325,7 +360,9 @@ Reasons for renaming
    
    (see Alternative)
 
-#. Both ``Strict`` and ``StrictData`` 
+#. ``BangPatterns``, ``Strict``, ``StrictData`` and ``LazyFieldAnnotations``
+
+   Both ``Strict`` and ``StrictData`` 
    have wrong meanings.
    ``Strict`` is not about allowing strict evaluation.
    But ``BangPatterns`` force it!
@@ -351,7 +388,9 @@ Reasons for renaming
 
    So, **the name** ``ExplicitLazyDataFields`` **is chosen.**
 	
-#. ``TransformListComp`` has a relative name. 
+#. ``TransformListComp`` 
+
+   It has a relative name. 
    How list comprehensions are transformed?
    
    It is about adding a special syntax inside the list comprehensions,
@@ -359,7 +398,9 @@ Reasons for renaming
 
    So, **the name** ``SQLSyntaxListComp`` **is chosen.**
  
-#. Both ``TypeAbstractions`` and ``TypeApplications`` 
+#. ``TypeAbstractions`` and ``TypeApplications``
+
+   Both ``TypeAbstractions`` and ``TypeApplications`` 
    have unclear meanings and
    they overlap a bit with each other.
    Additionally, it is unclear what "abstractions" means.
@@ -374,14 +415,17 @@ Reasons for renaming
 
    So, **the name** ``ExplicitTypeArguments`` **is chosen.**
 
-#. ``TypeSynonymInstances`` has multiple meanings
+#. ``TypeSynonymInstances`` 
+
+   It has multiple meanings
    and it is unclear which meaning is the right one:
    either about typing synonym of instances or 
    about instances with synonym of types property 
    or something else.
    
    Additionally, they have a name which is similar to
-   other extensions, which have nothing common with "overloading",
+   other extensions, which have nothing common 
+   with "instance properties",
    like ``UndecidableInstances``, ``FlexibleInstances`` 
    or ``IncoherentInstances``, ``OverlappingInstances``.
    
