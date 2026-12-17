@@ -80,7 +80,7 @@ ExtendedDefaultRules         LiberalDefaultDecls                6
 ExtendedLiterals             SuffixedLiterals                   7
 ForeignFunctionInterface     FFI                                8
 FunctionalDependencies       ClassFunDependencies               9
-ImplicitParams               ContextedInvasives                 10
+ImplicitParams               ConstraintLikeFunctions            10
 ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
 ImportShadowing              ImplicitShadowableImport           12
 InstanceSigs                 InstanceMethodSignatures           13
@@ -231,16 +231,16 @@ Reasons for renaming
    It has very broken terminology.
    And extension is neither about implicit rules, nor about params.
    
-   It is about special marked functions, which we call "invasive".
+   It is about special marked functions.
+   Such functions could be explicitly or implicitly contexted and they look
+   like constraint.
+   Being contexted, such functions are used as implicit parameters.
 
-   Such functions could be explicitly or implicitly contexted.
-   Being contexted, such invasive functions are used as implicit parameters.
-   And this looks like invasive entering into the function body (definition).
-
-   But also invasive functions could be explicitly defined, shadowed and
-   used as normal arguments.
+   But also such functions have properties of ordinary functions:
+   they could be explicitly defined, shadowed and
+   used as arguments.
    
-   So, **the new name** ``ContextedInvasives`` **is chosen.**
+   So, **the new name** ``ConstraintLikeFunctions`` **is chosen.**
 
 #. *Current name:* ``ImplicitStagePersistence`` 
 
