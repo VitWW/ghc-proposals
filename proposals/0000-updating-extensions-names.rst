@@ -1,4 +1,4 @@
-Updating Extensions Names
+Updating Extension Names
 ============================
 
 .. author:: Viktor WW
@@ -10,21 +10,21 @@ Updating Extensions Names
 .. sectnum::
 .. contents::
 
-We propose to update Extensions Names - add new more meaningful ones,
-and make the current ones as a synonyms.
+We propose to update Extension Names - add new, more meaningful ones,
+and make the current ones synonyms.
 
 Motivation
 ----------
 
-The new anniversary 10th version of GHC becomes avaible.
+The new 10th anniversary version of GHC becomes available.
 
-So, it is a right time to update Extensions Names!
+So, it is the right time to update Extension Names!
 
 GHC supports 136 extensions (which are described in 
 `Overview of all language extensions
 <https://downloads.haskell.org/ghc/latest/docs/users_guide/exts/table.html>`__ )
 
-Additional 6 extensions are alredy accepted, but not implemented yet:
+6 additional extensions are already accepted, but not implemented yet:
 
 - ``ExtraCommas``
 - ``ImportShadowing``
@@ -33,37 +33,37 @@ Additional 6 extensions are alredy accepted, but not implemented yet:
 - ``QualifiedStrings``
 - ``StringInterpolation``
 
-Some extensions names are meaningful!
-If someone awakes ma at 3 AM and ask me what extension ``ApplicativeDo`` means,
+Some extension names are meaningful!
+If someone wakes me at 3 AM and asks me what extension ``ApplicativeDo`` means,
 I reply that it is allowing a ``do`` syntax for ``Applicative``, not for ``Monad``.
 
-Some extensions names are meaningless!
-If someone awakes ma at 3 AM and ask me what extension ``TypeAbstractions`` means,
+Some extension names are meaningless!
+If someone wakes me at 3 AM and asks me what the extension ``TypeAbstractions`` means,
 I reply that it is "some abstraction" over type, so maybe this is about **Kinds**.
-And what about ``TransformListComp`` ?
+And what about ``TransformListComp``?
 
-Some extensions names are duplicated!
+Some extension names are duplicated!
 What is the difference between ``DisambiguateRecordFields`` and ``DuplicateRecordFields``?
 
-Some extensions names has wrong terminology, which pollute all the documentation!
-Types are not linear in ``LinearTypes`` extension!
-There is not about existential quantifier ``exists a.`` / ``∃a.`` in ``ExistentialQuantification`` extension!
-And it is not about synonyms of patterns in ``PatternSynonyms`` extension.
+Some extension names have wrong terminology, which pollutes all the documentation!
+Types are not linear in the ``LinearTypes`` extension!
+There is no existential quantifier ``exists a.`` / ``∃a.`` in the ``ExistentialQuantification`` extension!
+And it is not about synonyms of patterns in the ``PatternSynonyms`` extension.
 
 Most people just use mnemonics to remember all the names of extensions.
 But it is too many of them now to remember well every name.
 
-The right time is come to make all names of extensions meaningful!
+The time has come to make all names of extensions meaningful!
 
-Even this proposal looks controversial, but it is quite minimalistic.
+Even though this proposal looks controversial, it is quite minimalistic.
 
 
 Proposed Change Specification
 -----------------------------
 
-We introduce new extensions names and make the current ones as synonyms.
+We introduce new extension names and make the current ones synonyms.
 
-Reasons why the name is changed and why a new specific one name is chosen 
+Reasons why the name is changed and why a new specific name is chosen 
 are described further.
 
 ===========================  ================================== ================
@@ -107,10 +107,10 @@ This is 31 extension name. Which is about 22% of all names.
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In fresh implemented or non-implemented yet extensions
-old names are replaced with new ones without synonym.
+In fresh implemented or not-yet-implemented extensions
+old names are replaced with new ones without a synonym.
 
-But what to do with stable long supported names?
+But what to do with stable long-supported names?
 
 Not everyone knows, but ``GeneralizedNewtypeDeriving`` extension 
 has no one, but two names:
@@ -119,18 +119,18 @@ has no one, but two names:
 - British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
 
 This is because the British variant is not an additional extension, but
-US variant language extension has an alternate name: British one.
+US variant language extension has an alternate name: the British one.
 
 Adding an alternate name means adding literally just 1 line of code in GHC.
 It is change ``extensionAlternateNames`` function at ``compiler/GHC/Driver/Flags.hs``
 
-This proposal suggest to add extension alternate names to current names.
+This proposal suggests adding extension alternate names to current names.
 
-And for GHC 10.+ versions in Stage 2 names will be swapped,
-old names will become alternate names to new names.
+And for GHC 10.+ versions in Stage 2, names will be swapped,
+Old names will become alternate names to new names.
 
-The only place in documentation where old names are used - 
-in the description of such extension as a synonym.
+The only place in the documentation where old names are used - 
+in the description of such an extension as a synonym.
 
 Reasons for renaming
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -481,16 +481,17 @@ The primary alternative is "status quo".
 Alternative names for extensions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Some additional extensions names could be renamed too.
+Some additional extension names could be renamed too.
 
-Some extensions names are good enough and should not be renamed.
+Some extension names are good enough and should not be renamed.
 
-Some extensions names could be renamed to another names, than that proposed ones.
+Some extension names could be renamed to names other than the proposed ones.
 
 For example:
 
 - ``DelegatedTypeParameters`` is a better name then a ``RequiredTypeParameters``,
-  but it requires to change the terminology
+  but it requires changing the terminology
+
 
 Unresolved Questions
 --------------------
