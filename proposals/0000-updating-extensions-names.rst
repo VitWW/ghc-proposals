@@ -21,8 +21,8 @@ The new anniversary 10th version of GHC becomes avaible.
 So, it is a right time to update Extensions Names!
 
 GHC supports 136 extensions (which are described in 
-` Overview of all language extensions
-<https://downloads.haskell.org/ghc/latest/docs/users_guide/exts/table.html>`_ )
+`Overview of all language extensions
+<https://downloads.haskell.org/ghc/latest/docs/users_guide/exts/table.html>`__ )
 
 Additional 6 extensions are alredy accepted, but not implemented yet:
 
@@ -66,40 +66,40 @@ We introduce new extensions names and make the current ones as synonyms.
 Reasons why the name is changed and why a new specific one name is chosen 
 are described further.
 
-===========================  ==================================
-Current Extension name       New Extension name 
-===========================  ==================================
-AllowAmbiguousTypes          AmbiguousTypes
-BangPatterns                 StrictPatterns
-DataKinds                    DataKindPromotions
-DefaultSignatures            DefaultedClassMethods
-DisambiguateRecordFields     HomoTypedDuplicateFields
-DuplicateRecordFields        HeteroTypedDuplicateFields
-ExistentialQuantification    ExistentialForAll
-ExtendedDefaultRules         LiberalDefaultDecls
-ExtendedLiterals             SuffixedLiterals
-ForeignFunctionInterface     FFI
-FunctionalDependencies       ClassFunDependencies
-ImplicitParams               InvasiveParams
-ImplicitStagePersistence     ImplicitMixedLevelsPersistence
-ImportShadowing              ImplicitShadowableImport
-InstanceSigs                 InstanceMethodSignatures
-KindSignatures               KindAnnotations
-LinearTypes                  LinearConsumption
-OverloadedRecordDot          RecordDotSelector
-OverloadedRecordUpdate       FieldUpdateDotSelector
-MeaningfulMainReturn         ExitCodedMainReturn
-PatternSynonyms              DataLikePatterns
-RebindableSyntax             ImplicitUnPreludedOverloading
-RequiredTypeArguments        RequiredTypeParameters
-Strict                       ImplicitStrictParameters
-StrictData                   ImplicitStrictDataFields
-TransformListComp            SQLSyntaxListComp
-TypeAbstractions             ExplicitTypeParemeters
-TypeApplications             ExplicitTypeArguments
-TypeData                     DataLikeKindDecls
-TypeSynonymInstances         InstancesUseTypeSynonyms
-===========================  ==================================
+===========================  ================================== ================
+Current Extension name       New Extension name                 Reason number
+===========================  ================================== ================
+AllowAmbiguousTypes          AmbiguousTypes                     1
+BangPatterns                 StrictPatterns                     21
+DataKinds                    DataKindPromotions                 2
+DefaultSignatures            DefaultedClassMethods              3
+DisambiguateRecordFields     HomoTypedDuplicateFields           4
+DuplicateRecordFields        HeteroTypedDuplicateFields         4
+ExistentialQuantification    ExistentialForAll                  5
+ExtendedDefaultRules         LiberalDefaultDecls                6
+ExtendedLiterals             SuffixedLiterals                   7
+ForeignFunctionInterface     FFI                                8
+FunctionalDependencies       ClassFunDependencies               9
+ImplicitParams               InvasiveParams                     10
+ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
+ImportShadowing              ImplicitShadowableImport           12
+InstanceSigs                 InstanceMethodSignatures           13
+KindSignatures               KindAnnotations                    14
+LinearTypes                  LinearConsumption                  15
+OverloadedRecordDot          RecordDotSelector                  16
+OverloadedRecordUpdate       FieldUpdateDotSelector             16
+MeaningfulMainReturn         ExitCodedMainReturn                17
+PatternSynonyms              DataLikePatterns                   18
+RebindableSyntax             ImplicitUnPreludedOverloading      19
+RequiredTypeArguments        RequiredTypeParameters             20
+Strict                       ImplicitStrictParameters           21
+StrictData                   ImplicitStrictDataFields           21
+TransformListComp            SQLSyntaxListComp                  22
+TypeAbstractions             ExplicitTypeParemeters             23
+TypeApplications             ExplicitTypeArguments              23
+TypeData                     DataLikeKindDecls                  2
+TypeSynonymInstances         InstancesUseTypeSynonyms           24
+===========================  ================================== ================
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
