@@ -102,6 +102,8 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
+This is 31 extension name. Which is about 22% of all names.
+
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
