@@ -80,7 +80,7 @@ ExtendedDefaultRules         LiberalDefaultDecls                6
 ExtendedLiterals             SuffixedLiterals                   7
 ForeignFunctionInterface     FFI                                8
 FunctionalDependencies       ClassFunDependencies               9
-ImplicitParams               InvasiveParams                     10
+ImplicitParams               ContextedInvasives                 10
 ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
 ImportShadowing              ImplicitShadowableImport           12
 InstanceSigs                 InstanceMethodSignatures           13
@@ -229,15 +229,18 @@ Reasons for renaming
 #. *Current name:* ``ImplicitParams`` 
 
    It has very broken terminology.
-   And extension is not about implicit rules.
+   And extension is neithre about implicit rules, nor about params.
    
    It is about special marked functions, which we call "invasive".
+
    Such functions could be explicitly or implicitly contexted.
    Being contexted, such invasive functions are used as implicit parameters.
-   But also such functions could be explicitly defined, shadowed and
-   used as arguments.
+   And this looks like invasive entering into the function body (definition).
+
+   But also invasive functions could be explicitly defined, shadowed and
+   used as normal arguments.
    
-   So, **the name** ``InvasiveParams`` **is chosen.**
+   So, **the name** ``ContextedInvasives`` **is chosen.**
 
 #. *Current name:* ``ImplicitStagePersistence`` 
 
