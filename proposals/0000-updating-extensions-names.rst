@@ -119,14 +119,15 @@ has no one, but two names:
 - British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
 
 This is because the British variant is not an additional extension, but
-US variant language extension has a synonym: British one.
+US variant language extension has an alternate name: British one.
 
-Adding a synonym means adding literally just 1 line of code in GHC.
+Adding an alternate name means adding literally just 1 line of code in GHC.
+It is change ``extensionAlternateNames`` function at ``compiler/GHC/Driver/Flags.hs``
 
-This proposal suggest to add extension synonyms to current names.
+This proposal suggest to add extension alternate names to current names.
 
 And for GHC 10.+ versions in Stage 2 names will be swapped,
-old names will become synonyms to new ones.
+old names will become alternate names to new names.
 
 The only place in documentation where old names are used - 
 in the description of such extension as a synonym.
