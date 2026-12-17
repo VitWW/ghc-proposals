@@ -85,6 +85,7 @@ ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
 ImportShadowing              ImplicitShadowableImport           12
 InstanceSigs                 InstanceMethodSignatures           13
 KindSignatures               KindAnnotations                    14
+LazyFieldAnnotations         ExplicitLazyDataFields             23
 LinearTypes                  LinearConsumption                  15
 OverloadedRecordDot          RecordDotSelector                  16
 OverloadedRecordUpdate       FieldUpdateDotSelector             16
@@ -118,7 +119,7 @@ has no one, but two names:
 This is because the British variant is not an additional extension, but
 US variant language extension has a synonym: British one.
 
-Adding a synonym - it is literally just 1 line of code in GHC.
+Adding a synonym means adding literally just 1 line of code in GHC.
 
 This proposal suggest to add extension synonyms to current names.
 
@@ -143,15 +144,18 @@ Reasons for renaming
    They also looks unrelated.
    
    ``DataKinds`` is about promotion ``data`` to kinds.
+
    So, the name ``DataKindPromotions`` is chosen.
 
    ``TypeData`` is about declaration kinds the same way as ``data``.
+
    So, the name ``DataLikeKindDecls`` is chosen.
 
 #. ``DefaultSignatures`` is not about signatures of ``default`` declaration.
    
    It is about default realization of class method, 
    with specific signatures, marked with ``default`` keyword.
+
    So, the name ``DefaultedClassMethods`` is chosen.
 
 #. Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
@@ -159,10 +163,12 @@ Reasons for renaming
    
    ``DuplicateRecordFields`` is about using duplicate record fields,
    which has different types.
+
    So, the name ``HeteroTypedDuplicateFields`` is chosen.
 
-   ``DisambiguateRecordFields``is about limited use of duplicate record fields,
+   ``DisambiguateRecordFields`` is about limited use of duplicate record fields,
    which has same types.
+
    So, the name ``HomoTypedDuplicateFields`` is chosen.
 
 #. ``ExistentialQuantification`` is not about 
@@ -170,6 +176,7 @@ Reasons for renaming
    
    It is about universal quantifier ``forall a.`` / ``∀a.`` , 
    which is used in existential role.
+
    So, the name ``ExistentialForAll`` is chosen.
 
 #. ``ExtendedDefaultRules`` has relative name and unclear meaning. 
@@ -177,6 +184,7 @@ Reasons for renaming
    
    The extension is about Default Declarations, 
    which has liberal limitations relative to H98 limitations.
+
    So, the name ``LiberalDefaultDecls`` is chosen.   
 
 #. ``ForeignFunctionInterface`` is a good name.
@@ -190,6 +198,7 @@ Reasons for renaming
    
    It is about Literals with suffixes, 
    which specifies the type and a bit-size of literals.
+
    So, the name ``SuffixedLiterals`` is chosen. 
 
 #. ``FunctionalDependencies`` is a good name.
@@ -221,6 +230,7 @@ Reasons for renaming
    
    The extension is about path-based persistence of stage,
    which looks like mixing levels (separately positive ones and negative ones).
+
    So, the name ``ImplicitMixedLevelsPersistence`` is chosen.   
 
 #. ``ImportShadowing`` is a partial name.
@@ -229,12 +239,14 @@ Reasons for renaming
  
    It is about implicit rules, 
    which forcefully makes names from imports shadow-able.
+
    So, the name ``ImplicitShadowableImport`` is chosen. 
   
 #. ``InstanceSigs`` is not about 
    signatures of instances.
    
    It is about allowing explicit signatures for methods inside instances.
+
    So, the name ``InstanceMethodSignatures`` is chosen.
 
 #. ``KindSignatures`` is not about 
@@ -242,12 +254,14 @@ Reasons for renaming
    
    It is about allowing kind annotations for 
    some type parameters and arguments.
+
    So, the name ``KindAnnotations`` is chosen.
 
 #. ``LinearTypes`` is not about 
    linear types.
    
    It is about linear consumption of functional parameters.
+
    So, the name ``LinearConsumption`` is chosen.
    
 #. Both ``OverloadedRecordDot`` and ``OverloadedRecordUpdate`` 
@@ -257,10 +271,12 @@ Reasons for renaming
    like ``OverloadedStrings``, ``OverloadedLists`` and ``OverloadedLabels``.
    
    ``OverloadedRecordDot`` is about using a tight dot as a record selector.
+
    So, the name ``RecordDotSelector`` is chosen.
 
    ``OverloadedRecordUpdate`` is about using a tight dot 
    as a record field selector for updating.
+
    So, the name ``FieldUpdateDotSelector`` is chosen.
    
 #. ``MeaningfulMainReturn`` has a relative name. 
@@ -268,6 +284,7 @@ Reasons for renaming
    
    It is about action after finishing the ``main`` function, 
    which terminates evaluation with the exit code.
+
    So, the name ``ExitCodedMainReturn`` is chosen. 
 
 #. ``PatternSynonyms`` has very broken terminology.
@@ -275,6 +292,7 @@ Reasons for renaming
    
    It is about patterns, usually form data constructors, 
    which looks like data constructors.
+
    So, the name ``DataLikePatterns`` is chosen. 
 
 #. ``RebindableSyntax`` is not about 
@@ -282,23 +300,27 @@ Reasons for renaming
    
    It is about implicit rules,
    which un-qualify overloading function names from Prelude.
+
    So, the name ``ImplicitUnPreludedOverloading`` is chosen.
   
 #. ``RequiredTypeArguments`` is not about 
    arguments.
    ::
    
-      --  ---------- parameters
-	  --  v v v
-	  foo x y z = bar x y z
-	  --              ^ ^ ^
-	  --  arguments -------
+      --  parameters
+      --  | | |
+      --  v v v
+      foo x y z = bar z y x
+      --              ^ ^ ^
+      --              | | |
+      --           arguments
 	  
    A mnemonic says "(P)Parameters are for (P)Placeholders, 
    (A)Arguments are for (A)Actual use."
    
    Extension is about parameters,
    which could be a requested type.
+
    So, the name ``RequiredTypeParameters`` is chosen.
    
    (see Alternative)
@@ -312,19 +334,29 @@ Reasons for renaming
    ``BangPatterns`` is a good name, but it looks 
    unrelated to ``Strict*`` extensions.
    It marks values, which should be evaluated strictly.
+
    So, the name ``StrictPatterns`` is chosen.
    
    ``Strict`` is about implicit strict function parameters.
+
    So, the name ``ImplicitStrictParameters`` is chosen.
 
    ``StrictData`` is about implicit strict data fields.
-   So, the name ``ImplicitStrictDataFields`` is chosen. 	
+
+   So, the name ``ImplicitStrictDataFields`` is chosen.
+
+   ``LazyFieldAnnotations`` is a good name, but it looks 
+   unrelated to ``StrictData`` extensions.
+   It marks data fields, which should be evaluated lazyly.
+
+   So, the name ``ExplicitLazyDataFields`` is chosen.
 	
 #. ``TransformListComp`` has a relative name. 
    How list comprehensions are transformed?
    
    It is about adding a special syntax inside the list comprehensions,
    which looks like a SQL syntax.
+
    So, the name ``SQLSyntaxListComp`` is chosen.
  
 #. Both ``TypeAbstractions`` and ``TypeApplications`` 
@@ -334,10 +366,12 @@ Reasons for renaming
    
    ``TypeAbstractions`` is about explicit writing types 
    as function parameters.
+
    So, the name ``ExplicitTypeParemeters`` is chosen.
 
    ``TypeApplications``  is about explicit writing types 
    as function arguments.
+
    So, the name ``ExplicitTypeArguments`` is chosen. 
 
 #. ``TypeSynonymInstances`` has multiple meanings
@@ -352,6 +386,7 @@ Reasons for renaming
    or ``IncoherentInstances``, ``OverlappingInstances``.
    
    Extension is about using type synonyms in instances.
+
    So, the name ``InstancesUseTypeSynonyms`` is chosen.
    
 
@@ -369,8 +404,8 @@ LANGUAGE pragma.
     {-# LANGUGE DataLikeKindDecls      #-}
     {-# LANGUGE RequiredTypeParameters #-}
 	
-	main :: IO ()
-	main = pure ()
+    main :: IO ()
+    main = pure ()
 
 
 Costs and Drawbacks
