@@ -89,6 +89,7 @@ LazyFieldAnnotations         ExplicitLazyDataFields             23
 LinearTypes                  LinearConsumption                  15
 OverloadedRecordDot          RecordDotSelector                  16
 OverloadedRecordUpdate       FieldUpdateDotSelector             16
+MagicHash                    HashSuffix                         25
 MeaningfulMainReturn         ExitCodedMainReturn                17
 PatternSynonyms              DataLikePatterns                   18
 RebindableSyntax             ImplicitUnPreludedOverloading      19
@@ -102,7 +103,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 31 extension name. Which is about 22% of all names.
+This is 32 extension name. Which is about 22% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -438,7 +439,15 @@ Reasons for renaming
    Extension is about using type synonyms in instances.
 
    So, **the new name** ``InstancesUseTypeSynonyms`` **is chosen.**
+
+#. *Current name:* ``MagicHash`` 
+
+   It has a relative name and magical. How magical is Hash?
    
+   It is about using Hash as a suffix in identifers.
+
+   So, **the new name** ``HashSuffix`` **is chosen.**
+
 
 Examples
 --------
