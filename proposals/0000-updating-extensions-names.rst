@@ -471,9 +471,12 @@ LANGUAGE pragma.
     {-# LANGUGE ExplicitTypeArguments  #-}
     {-# LANGUGE DataLikeKindDecls      #-}
     {-# LANGUGE RequiredTypeParameters #-}
+    {-# LANGUGE RealLikeIntegers       #-}
 	
     main :: IO ()
     main = pure ()
+
+The meanings of the new language extensions are understood from the meaningful new names.
 
 
 Costs and Drawbacks
