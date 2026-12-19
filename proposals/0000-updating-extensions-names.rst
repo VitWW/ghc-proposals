@@ -91,6 +91,7 @@ OverloadedRecordDot          RecordDotSelector                  16
 OverloadedRecordUpdate       FieldUpdateDotSelector             16
 MagicHash                    HashSuffix                         25
 MeaningfulMainReturn         ExitCodedMainReturn                17
+NumDecimals                  RealLikeIntegers                   26
 PatternSynonyms              DataLikePatterns                   18
 RebindableSyntax             ImplicitUnPreludedOverloading      19
 RequiredTypeArguments        RequiredTypeParameters             20
@@ -447,6 +448,14 @@ Reasons for renaming
    It is about using Hash as a suffix in identifers.
 
    So, **the new name** ``HashSuffix`` **is chosen.**
+
+#. *Current name:* ``NumDecimals`` 
+
+   It has unclear meanings, even though it is described quite directly, about "Num" class overloading.
+   
+   The extension is about parsing RealFormatted literals in Scientific notation as Integers.
+
+   So, **the new name** ``RealLikeIntegers`` **is chosen.**
 
 
 Examples
