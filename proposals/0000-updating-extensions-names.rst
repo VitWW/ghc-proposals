@@ -97,7 +97,7 @@ LazyFieldAnnotations         ExplicitLazyDataFields             23
 LinearTypes                  LinearConsumption                  15
 OverloadedRecordDot          RecordDotSelector                  16
 OverloadedRecordUpdate       FieldUpdateDotSelector             16
-MagicHash                    HashSuffix                         25
+MagicHash                    HashSuffixedNames                  25
 MeaningfulMainReturn         ExitCodedMainReturn                17
 NamedDefaults                SpecifiedDefaultDecls              28
 NumDecimals                  RealLikeIntegers                   26
@@ -455,9 +455,9 @@ Reasons for renaming
 
    It has a relative name and magical. How magical is Hash?
    
-   It is about using Hash as a suffix in identifers.
+   It is about using Hash as a suffix in identifers/names.
 
-   So, **the new name** ``HashSuffix`` **is chosen.**
+   So, **the new name** ``HashSuffixedNames`` **is chosen.**
 
 #. *Current name:* ``NumDecimals`` 
 
