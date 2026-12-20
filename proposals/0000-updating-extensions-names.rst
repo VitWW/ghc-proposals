@@ -80,7 +80,7 @@ Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
 AllowAmbiguousTypes          AmbiguousTypes                     1
 BangPatterns                 StrictPatterns                     2 (*see* 33)
-DataKinds                    DataKindPromotions                 3
+DataKinds                    DataKindPromotion                  3
 DefaultSignatures            DefaultedClassMethods              4
 DisambiguateRecordFields     HomoTypedDuplicateFields           5
 DuplicateRecordFields        HeteroTypedDuplicateFields         6 (*see* 5)
@@ -173,7 +173,7 @@ Reasons for renaming
    
    ``DataKinds`` is about promotion ``data`` to kinds.
 
-   So, **the new name** ``DataKindPromotions`` **is chosen.**
+   So, **the new name** ``DataKindPromotion`` **is chosen.**
 
    ``TypeData`` is about declaring kinds the same way as ``data``.
 
