@@ -100,6 +100,7 @@ OverloadedRecordUpdate       FieldUpdateDotSelector             16
 MagicHash                    HashSuffixedNames                  25
 MeaningfulMainReturn         ExitCodedMainReturn                17
 NamedDefaults                SpecifiedDefaultDecls              28
+NamedFieldPuns               RecordFieldsPuns                   29
 NumDecimals                  RealLookingIntegers                26
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   18
@@ -114,7 +115,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 36 new extension names. Which is about 25% of all names.
+This is 37 new extension names. Which is about 26% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -491,6 +492,14 @@ Reasons for renaming
    It is about allowing explicit specify classnames for in default declarations.
 
    So, **the new name** ``SpecifiedDefaultDecls`` **is chosen.**
+
+#. *Current name:* ``NamedFieldPuns`` 
+
+   It has an outdated terminology. Which field is named?
+   
+   The extesion is about punning record fields.
+
+   So, **the new name** ``RecordFieldsPuns`` **is chosen.**
 
 Examples
 --------
