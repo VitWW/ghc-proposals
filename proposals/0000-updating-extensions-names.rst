@@ -95,13 +95,13 @@ InstanceSigs                 InstanceMethodSignatures           16
 KindSignatures               KindAnnotations                    17
 LazyFieldAnnotations         ExplicitLazyDataFields             18
 LinearTypes                  LinearConsumption                  19
-OverloadedRecordDot          RecordDotSelector                  20
-OverloadedRecordUpdate       FieldUpdateDotSelector             21
-MagicHash                    HashSuffixedNames                  22
-MeaningfulMainReturn         ExitCodedMainReturn                23
-NamedDefaults                SpecifiedDefaultDecls              24
-NamedFieldPuns               RecordFieldsPuns                   25
-NumDecimals                  RealLookingIntegers                26
+MagicHash                    HashSuffixedNames                  20
+MeaningfulMainReturn         ExitCodedMainReturn                21
+NamedDefaults                SpecifiedDefaultDecls              22
+NamedFieldPuns               RecordFieldsPuns                   23
+NumDecimals                  RealLookingIntegers                24
+OverloadedRecordDot          RecordDotSelector                  25
+OverloadedRecordUpdate       FieldUpdateDotSelector             26
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   28
 PolyKinds                    ImplicitPolyKinds                  29
@@ -158,6 +158,8 @@ Reasons for renaming
    so the "allow" word is redundant here.
    
    So, **the new name** ``AmbiguousTypes`` **is chosen.**
+
+#. see (40) for ``BangPatterns``
    
 #. *Current names:* ``DataKinds`` and ``TypeData``
 
@@ -182,7 +184,7 @@ Reasons for renaming
 
    So, **the new name** ``DefaultedClassMethods`` **is chosen.**
 
-#. *Current names:* ``DuplicateRecordFields`` and ``DisambiguateRecordFields``
+#. *Current names:* ``DisambiguateRecordFields`` and ``DuplicateRecordFields``
 
    Both ``DuplicateRecordFields`` and ``DisambiguateRecordFields`` 
    have tautological meanings, and they overlap a bit with each other.
@@ -196,6 +198,8 @@ Reasons for renaming
    which have the same types.
 
    So, **the new name** ``HomoTypedDuplicateFields`` **is chosen.**
+
+#. see (40) for ``DuplicateRecordFields``
 
 #. *Current name:* ``ExistentialQuantification``
 
@@ -217,14 +221,6 @@ Reasons for renaming
 
    So, **the new name** ``LiberalDefaultDecls`` **is chosen.**
 
-#. *Current name:* ``ForeignFunctionInterface`` 
-
-   It is a good name.
-   But similar extensions have the abbreviation "FFI"
-   in their names: ``InterruptibleFFI``, ``UnliftedFFITypes``
-
-   So, **the new name** ``FFI`` **is chosen.**
-
 #. *Current name:* ``ExtendedLiterals`` 
 
    It has a relative name. 
@@ -234,6 +230,14 @@ Reasons for renaming
    which specify the type and a bit-size of the literals.
 
    So, **the new name** ``SuffixedLiterals`` **is chosen.**
+   
+#. *Current name:* ``ForeignFunctionInterface`` 
+
+   It is a good name.
+   But similar extensions have the abbreviation "FFI"
+   in their names: ``InterruptibleFFI``, ``UnliftedFFITypes``
+
+   So, **the new name** ``FFI`` **is chosen.**
 
 #. *Current name:* ``FunctionalDependencies`` 
 
@@ -315,6 +319,8 @@ Reasons for renaming
 
    So, **the new name** ``KindAnnotations`` **is chosen.**
 
+#. see (40) for ``LazyFieldAnnotations``
+
 #. *Current name:* ``LinearTypes`` 
 
    It is not about linear types.
@@ -381,6 +387,8 @@ Reasons for renaming
 
    So, **the new name** ``FieldUpdateDotSelector`` **is chosen.**
 
+#. see (40) for ``OverloadedRecordUpdate``
+
 #. *Current name:* ``PatternGuards`` 
 
    It has an unclear name. What is the pattern in this guard?
@@ -442,7 +450,7 @@ Reasons for renaming
    
    (see Alternative)
 
-#. *Current names:* ``BangPatterns``, ``Strict``, ``StrictData`` and ``LazyFieldAnnotations``
+#. *Current names:* ``Strict``, ``StrictData``, ``BangPatterns`` and ``LazyFieldAnnotations``
 
    Both ``Strict`` and ``StrictData`` 
    have wrong meanings.
@@ -470,6 +478,8 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitLazyDataFields`` **is chosen.**
 
+#. see (40) for ``StrictData``
+
 #. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
 
    Both ``TemplateHaskell`` and ``TemplateHaskellQuotes`` 
@@ -483,6 +493,8 @@ Reasons for renaming
    ``TemplateHaskellQuotes`` is about using quasi-qoutes for templates.
 
    So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
+
+#. see (40) for ``TemplateHaskellQuotes``
 
 #. *Current name:* ``TransformListComp`` 
 
@@ -510,6 +522,10 @@ Reasons for renaming
    as function arguments.
 
    So, **the new name** ``ExplicitTypeArguments`` **is chosen.**
+
+#. see (40) for ``TypeApplications``
+
+#. see (40) for ``TypeData``
 
 #. *Current name:* ``TypeSynonymInstances`` 
 
