@@ -119,7 +119,7 @@ TransformListComp            SQLLikeListComp                    38
 TypeAbstractions             ExplicitTypeParemeters             39
 TypeApplications             ExplicitTypeArguments              40 (*see* 39)
 TypeData                     DataLikeKindDecls                  41 (*see* 3)
-TypeSynonymInstances         InstancesUseTypeSynonyms           42
+TypeSynonymInstances         InstanceUseTypeSynonyms            42
 ===========================  ================================== ================
 
 This is 42 new extension names. Which is about 29% of all names.
@@ -563,7 +563,7 @@ Reasons for renaming
    
    Extension is about using type synonyms in instances.
 
-   So, **the new name** ``InstancesUseTypeSynonyms`` **is chosen.**
+   So, **the new name** ``InstanceUseTypeSynonyms`` **is chosen.**
    
 
 Examples
