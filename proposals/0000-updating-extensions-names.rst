@@ -113,7 +113,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 34 new extension names. Which is about 24% of all names.
+This is 35 new extension names. Which is about 24% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
