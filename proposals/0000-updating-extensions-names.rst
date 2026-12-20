@@ -77,48 +77,48 @@ are described further.
 Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
 AllowAmbiguousTypes          AmbiguousTypes                     1
-BangPatterns                 StrictPatterns                     21
-DataKinds                    DataKindPromotions                 2
-DefaultSignatures            DefaultedClassMethods              3
-DisambiguateRecordFields     HomoTypedDuplicateFields           4
-DuplicateRecordFields        HeteroTypedDuplicateFields         4
-ExistentialQuantification    ExistentialForAll                  5
-ExtendedDefaultRules         LiberalDefaultDecls                6
-ExtendedLiterals             SuffixedLiterals                   7
-ForeignFunctionInterface     FFI                                8
-FunctionalDependencies       ClassFunDependencies               9
-GADTSyntax                   SignaturedDataDecls                28
-ImplicitParams               ConstraintLikeFunctions            10
-ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
-ImportShadowing              ImplicitShadowableImport           12
-InstanceSigs                 InstanceMethodSignatures           13
-KindSignatures               KindAnnotations                    14
-LazyFieldAnnotations         ExplicitLazyDataFields             23
-LinearTypes                  LinearConsumption                  15
-OverloadedRecordDot          RecordDotSelector                  16
-OverloadedRecordUpdate       FieldUpdateDotSelector             16
-MagicHash                    HashSuffixedNames                  25
-MeaningfulMainReturn         ExitCodedMainReturn                17
-NamedDefaults                SpecifiedDefaultDecls              28
-NamedFieldPuns               RecordFieldsPuns                   29
+BangPatterns                 StrictPatterns                     2
+DataKinds                    DataKindPromotions                 3
+DefaultSignatures            DefaultedClassMethods              4
+DisambiguateRecordFields     HomoTypedDuplicateFields           5
+DuplicateRecordFields        HeteroTypedDuplicateFields         6
+ExistentialQuantification    ExistentialForAll                  7
+ExtendedDefaultRules         LiberalDefaultDecls                8
+ExtendedLiterals             SuffixedLiterals                   9
+ForeignFunctionInterface     FFI                                10
+FunctionalDependencies       ClassFunDependencies               11
+GADTSyntax                   SignaturedDataDecls                12
+ImplicitParams               ConstraintLikeFunctions            13
+ImplicitStagePersistence     ImplicitMixedLevelsPersistence     14
+ImportShadowing              ImplicitShadowableImport           15
+InstanceSigs                 InstanceMethodSignatures           16
+KindSignatures               KindAnnotations                    17
+LazyFieldAnnotations         ExplicitLazyDataFields             18
+LinearTypes                  LinearConsumption                  19
+OverloadedRecordDot          RecordDotSelector                  20
+OverloadedRecordUpdate       FieldUpdateDotSelector             21
+MagicHash                    HashSuffixedNames                  22
+MeaningfulMainReturn         ExitCodedMainReturn                23
+NamedDefaults                SpecifiedDefaultDecls              24
+NamedFieldPuns               RecordFieldsPuns                   25
 NumDecimals                  RealLookingIntegers                26
 PatternGuards                CaseGuards                         27
-PatternSynonyms              DataLikePatterns                   18
-PolyKinds                    ImplicitPolyKinds                  30
-RebindableSyntax             ImplicitUnPreludedOverloading      19
-RequiredTypeArguments        RequiredTypeParameters             20
-Strict                       ImplicitStrictParameters           21
-StrictData                   ImplicitStrictDataFields           21
-TemplateHaskell              Templates                          31
-TemplateHaskellQuotes        QuasiQuotedTemplates               31
-TransformListComp            SQLSyntaxListComp                  22
-TypeAbstractions             ExplicitTypeParemeters             23
-TypeApplications             ExplicitTypeArguments              23
-TypeData                     DataLikeKindDecls                  2
-TypeSynonymInstances         InstancesUseTypeSynonyms           24
+PatternSynonyms              DataLikePatterns                   28
+PolyKinds                    ImplicitPolyKinds                  29
+RebindableSyntax             ImplicitUnPreludedOverloading      30
+RequiredTypeArguments        RequiredTypeParameters             31
+Strict                       ImplicitStrictParameters           32
+StrictData                   ImplicitStrictDataFields           33
+TemplateHaskell              Templates                          34
+TemplateHaskellQuotes        QuasiQuotedTemplates               35
+TransformListComp            SQLSyntaxListComp                  36
+TypeAbstractions             ExplicitTypeParemeters             37
+TypeApplications             ExplicitTypeArguments              38
+TypeData                     DataLikeKindDecls                  39
+TypeSynonymInstances         InstancesUseTypeSynonyms           40
 ===========================  ================================== ================
 
-This is 39 new extension names. Which is about 27% of all names.
+This is 40 new extension names. Which is about 28% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -243,6 +243,15 @@ Reasons for renaming
 
    So, **the new name** ``ClassFunDependencies`` **is chosen.**
 
+#. *Current name:* ``GADTSyntax`` 
+
+   It is a memorable name, but it is not self-explanatored.
+   It has a relative name. What syntax is for GADTs?
+   
+   The extension is about using type signatures for data and newtype declarations.
+
+   So, **the new name** ``SignaturedDataDecls`` **is chosen.**
+
 #. *Current name:* ``ImplicitParams`` 
 
    It has very broken terminology.
@@ -313,6 +322,47 @@ Reasons for renaming
    It is about linear consumption of functional parameters.
 
    So, **the new name** ``LinearConsumption`` **is chosen.**
+
+#. *Current name:* ``MagicHash`` 
+
+   It has a relative name and magical. How magical is Hash?
+   
+   It is about using Hash as a suffix in identifers/names.
+
+   So, **the new name** ``HashSuffixedNames`` **is chosen.**
+
+#. *Current name:* ``MeaningfulMainReturn`` 
+
+   It has a relative name. How meaningful?
+   
+   It is about action after finishing the ``main`` function, 
+   which terminates evaluation with the exit code.
+
+   So, **the new name** ``ExitCodedMainReturn`` **is chosen.**
+
+#. *Current name:* ``NamedDefaults`` 
+
+   It has an unclear which default?
+   
+   It is about allowing explicit specify classnames for in default declarations.
+
+   So, **the new name** ``SpecifiedDefaultDecls`` **is chosen.**
+
+#. *Current name:* ``NamedFieldPuns`` 
+
+   It has an outdated terminology. Which field is named?
+   
+   The extesion is about punning record fields.
+
+   So, **the new name** ``RecordFieldsPuns`` **is chosen.**
+
+#. *Current name:* ``NumDecimals`` 
+
+   It has unclear meanings, even though it is described quite directly, about "Num" class overloading.
+   
+   The extension is about parsing Real-Looking literals in Scientific notation as Integers.
+
+   So, **the new name** ``RealLookingIntegers`` **is chosen.**
    
 #. *Current names:* ``OverloadedRecordDot`` and ``OverloadedRecordUpdate``
 
@@ -330,15 +380,14 @@ Reasons for renaming
    as a record field selector for updating.
 
    So, **the new name** ``FieldUpdateDotSelector`` **is chosen.**
-   
-#. *Current name:* ``MeaningfulMainReturn`` 
 
-   It has a relative name. How meaningful?
-   
-   It is about action after finishing the ``main`` function, 
-   which terminates evaluation with the exit code.
+#. *Current name:* ``PatternGuards`` 
 
-   So, **the new name** ``ExitCodedMainReturn`` **is chosen.**
+   It has an unclear name. What is the pattern in this guard?
+   
+   It is about allowing guards in case altenatives.
+
+   So, **the new name** ``CaseGuards`` **is chosen.**
 
 #. *Current name:* ``PatternSynonyms`` 
 
@@ -349,6 +398,17 @@ Reasons for renaming
    which look like data constructors.
 
    So, **the new name** ``DataLikePatterns`` **is chosen.**
+
+#. *Current name:* ``PolyKinds`` 
+
+   It is a partial name.
+   It is about kinds and about polymorphism,
+   but it is not about polymorphic kinds.
+ 
+   It is about implicit rules, 
+   which forcefully make kinds to be polymorphic during inferring.
+
+   So, **the new name** ``ImplicitPolyKinds`` **is chosen.**
 
 #. *Current name:* ``RebindableSyntax`` 
 
@@ -409,7 +469,21 @@ Reasons for renaming
    It marks data fields, which should be evaluated lazily.
 
    So, **the new name** ``ExplicitLazyDataFields`` **is chosen.**
-	
+
+#. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
+
+   Both ``TemplateHaskell`` and ``TemplateHaskellQuotes`` 
+   have good names, but outdated, and
+   they overlap a bit with each other.
+   
+   ``TemplateHaskell`` is about allowing templates.
+
+   So, **the new name** ``Templates`` **is chosen.**
+
+   ``TemplateHaskellQuotes`` is about using quasi-qoutes for templates.
+
+   So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
+
 #. *Current name:* ``TransformListComp`` 
 
    It has a relative name. 
@@ -454,80 +528,6 @@ Reasons for renaming
    Extension is about using type synonyms in instances.
 
    So, **the new name** ``InstancesUseTypeSynonyms`` **is chosen.**
-
-#. *Current name:* ``MagicHash`` 
-
-   It has a relative name and magical. How magical is Hash?
-   
-   It is about using Hash as a suffix in identifers/names.
-
-   So, **the new name** ``HashSuffixedNames`` **is chosen.**
-
-#. *Current name:* ``NumDecimals`` 
-
-   It has unclear meanings, even though it is described quite directly, about "Num" class overloading.
-   
-   The extension is about parsing Real-Looking literals in Scientific notation as Integers.
-
-   So, **the new name** ``RealLookingIntegers`` **is chosen.**
-   
-#. *Current name:* ``PatternGuards`` 
-
-   It has an unclear name. What is the pattern in this guard?
-   
-   It is about allowing guards in case altenatives.
-
-   So, **the new name** ``CaseGuards`` **is chosen.**
-
-#. *Current name:* ``GADTSyntax`` 
-
-   It is a memorable name, but it is not self-explanatored.
-   It has a relative name. What syntax is for GADTs?
-   
-   The extension is about using type signatures for data and newtype declarations.
-
-   So, **the new name** ``SignaturedDataDecls`` **is chosen.**
-
-#. *Current name:* ``NamedDefaults`` 
-
-   It has an unclear which default?
-   
-   It is about allowing explicit specify classnames for in default declarations.
-
-   So, **the new name** ``SpecifiedDefaultDecls`` **is chosen.**
-
-#. *Current name:* ``NamedFieldPuns`` 
-
-   It has an outdated terminology. Which field is named?
-   
-   The extesion is about punning record fields.
-
-   So, **the new name** ``RecordFieldsPuns`` **is chosen.**
-
-#. *Current name:* ``PolyKinds`` 
-
-   It is a partial name.
-   It is about kinds and about polymorphism,
-   but it is not about polymorphic kinds.
- 
-   It is about implicit rules, 
-   which forcefully make kinds to be polymorphic during inferring.
-
-   So, **the new name** ``ImplicitPolyKinds`` **is chosen.**
-
-#. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
-
-   Both ``TemplateHaskell`` and ``TemplateHaskellQuotes`` 
-   have good names, but outdated, and
-   they overlap a bit with each other.
-   
-   ``TemplateHaskell`` is about allowing templates.
-
-   So, **the new name** ``Templates`` **is chosen.**
-
-   ``TemplateHaskellQuotes`` is about using quasi-qoutes for templates.
-
-   So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
    
 
 Examples
