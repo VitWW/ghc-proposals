@@ -102,8 +102,8 @@ MeaningfulMainReturn         ExitCodedMainReturn                21
 NamedDefaults                SeparatedDefaultDecls              22
 NamedFieldPuns               RecordFieldsPuns                   23
 NumDecimals                  RealLookingIntegers                24
-OverloadedRecordDot          RecordDotSelector                  25
-OverloadedRecordUpdate       FieldUpdateDotSelector             26 (*see* 25)
+OverloadedRecordDot          RecordDotSelect                    25
+OverloadedRecordUpdate       RecordDotUpdate                    26 (*see* 25)
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   28
 PolyKinds                    ImplicitPolyKinds                  29
@@ -384,12 +384,12 @@ Reasons for renaming
    
    ``OverloadedRecordDot`` is about using a tight dot as a record selector.
 
-   So, **the new name** ``RecordDotSelector`` **is chosen.**
+   So, **the new name** ``RecordDotSelect`` **is chosen.**
 
    ``OverloadedRecordUpdate`` is about using a tight dot 
    as a record field selector for updating.
 
-   So, **the new name** ``FieldUpdateDotSelector`` **is chosen.**
+   So, **the new name** ``RecordDotUpdate`` **is chosen.**
 
 #. see (25) for ``OverloadedRecordUpdate``
 
