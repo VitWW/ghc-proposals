@@ -87,6 +87,7 @@ ExtendedDefaultRules         LiberalDefaultDecls                6
 ExtendedLiterals             SuffixedLiterals                   7
 ForeignFunctionInterface     FFI                                8
 FunctionalDependencies       ClassFunDependencies               9
+GADTSyntax                   SignaturedDataDecls                28
 ImplicitParams               ConstraintLikeFunctions            10
 ImplicitStagePersistence     ImplicitMixedLevelsPersistence     11
 ImportShadowing              ImplicitShadowableImport           12
@@ -112,7 +113,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 33 extension name. Which is about 22% of all names.
+This is 34 new extension names. Which is about 24% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -472,6 +473,15 @@ Reasons for renaming
    It is about allowing guards in case altenatives.
 
    So, **the new name** ``CaseGuards`` **is chosen.**
+
+#. *Current name:* ``GADTSyntax`` 
+
+   It is a memorable name, but it is not self-explanatored.
+   It has a relative name. What syntax is for GADTs?
+   
+   The extension is about using type signatures for data and newtype declarations.
+
+   So, **the new name** ``SignaturedDataDecls`` **is chosen.**
 
 
 Examples
