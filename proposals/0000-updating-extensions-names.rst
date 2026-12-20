@@ -104,6 +104,7 @@ NamedFieldPuns               RecordFieldsPuns                   29
 NumDecimals                  RealLookingIntegers                26
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   18
+PolyKinds                    ImplicitPolyKinds                  30
 RebindableSyntax             ImplicitUnPreludedOverloading      19
 RequiredTypeArguments        RequiredTypeParameters             20
 Strict                       ImplicitStrictParameters           21
@@ -500,6 +501,17 @@ Reasons for renaming
    The extesion is about punning record fields.
 
    So, **the new name** ``RecordFieldsPuns`` **is chosen.**
+
+#. *Current name:* ``PolyKinds`` 
+
+   It is a partial name.
+   It is about kinds and about polymorphism,
+   but it is not about polymorphic kinds.
+ 
+   It is about implicit rules, 
+   which forcefully make kinds to be polymorphic during inferring.
+
+   So, **the new name** ``ImplicitPolyKinds`` **is chosen.**
 
 Examples
 --------
