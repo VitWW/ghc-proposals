@@ -99,6 +99,7 @@ OverloadedRecordDot          RecordDotSelector                  16
 OverloadedRecordUpdate       FieldUpdateDotSelector             16
 MagicHash                    HashSuffix                         25
 MeaningfulMainReturn         ExitCodedMainReturn                17
+NamedDefaults                SpecifiedDefaultDecls              28
 NumDecimals                  RealLikeIntegers                   26
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   18
@@ -113,7 +114,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 35 new extension names. Which is about 24% of all names.
+This is 36 new extension names. Which is about 25% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -483,6 +484,13 @@ Reasons for renaming
 
    So, **the new name** ``SignaturedDataDecls`` **is chosen.**
 
+#. *Current name:* ``NamedDefaults`` 
+
+   It has an unclear which default?
+   
+   It is about allowing explicit specify classnames for in default declarations.
+
+   So, **the new name** ``SpecifiedDefaultDecls`` **is chosen.**
 
 Examples
 --------
