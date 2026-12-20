@@ -99,6 +99,7 @@ OverloadedRecordUpdate       FieldUpdateDotSelector             16
 MagicHash                    HashSuffix                         25
 MeaningfulMainReturn         ExitCodedMainReturn                17
 NumDecimals                  RealLikeIntegers                   26
+PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   18
 RebindableSyntax             ImplicitUnPreludedOverloading      19
 RequiredTypeArguments        RequiredTypeParameters             20
@@ -111,7 +112,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 32 extension name. Which is about 22% of all names.
+This is 33 extension name. Which is about 22% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -463,6 +464,14 @@ Reasons for renaming
    The extension is about parsing RealFormatted literals in Scientific notation as Integers.
 
    So, **the new name** ``RealLikeIntegers`` **is chosen.**
+   
+#. *Current name:* ``PatternGuards`` 
+
+   It has an unclear name. What is the pattern in this guard?
+   
+   It is about allowing guards in case altenatives.
+
+   So, **the new name** ``CaseGuards`` **is chosen.**
 
 
 Examples
