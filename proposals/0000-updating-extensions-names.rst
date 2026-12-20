@@ -50,6 +50,13 @@ Types are not linear in the ``LinearTypes`` extension!
 There is no existential quantifier ``exists a.`` / ``∃a.`` in the ``ExistentialQuantification`` extension!
 And it is not about synonyms of patterns in the ``PatternSynonyms`` extension.
 
+Some related extension looks like unrelated!
+Is ``BangPatterns`` retated to ``Strict`` or not?
+And what about ``ImplicitStagePersistence`` and `ExplicitLevelImports```?
+
+Some unrelated extension looks like related!
+For example ``OverloadedRecordDot`` and ``OverloadedStrings`` and many otheres.
+
 Most people just use mnemonics to remember all the names of extensions.
 But it is too many of them now to remember well every name.
 
