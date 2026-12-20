@@ -77,11 +77,11 @@ are described further.
 Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
 AllowAmbiguousTypes          AmbiguousTypes                     1
-BangPatterns                 StrictPatterns                     2
+BangPatterns                 StrictPatterns                     2 (see 32)
 DataKinds                    DataKindPromotions                 3
 DefaultSignatures            DefaultedClassMethods              4
 DisambiguateRecordFields     HomoTypedDuplicateFields           5
-DuplicateRecordFields        HeteroTypedDuplicateFields         6
+DuplicateRecordFields        HeteroTypedDuplicateFields         6 (see 5)
 ExistentialQuantification    ExistentialForAll                  7
 ExtendedDefaultRules         LiberalDefaultDecls                8
 ExtendedLiterals             SuffixedLiterals                   9
@@ -93,7 +93,7 @@ ImplicitStagePersistence     ImplicitMixedLevelsPersistence     14
 ImportShadowing              ImplicitShadowableImport           15
 InstanceSigs                 InstanceMethodSignatures           16
 KindSignatures               KindAnnotations                    17
-LazyFieldAnnotations         ExplicitLazyDataFields             18
+LazyFieldAnnotations         ExplicitLazyDataFields             18 (see 32)
 LinearTypes                  LinearConsumption                  19
 MagicHash                    HashSuffixedNames                  20
 MeaningfulMainReturn         ExitCodedMainReturn                21
@@ -101,20 +101,20 @@ NamedDefaults                SpecifiedDefaultDecls              22
 NamedFieldPuns               RecordFieldsPuns                   23
 NumDecimals                  RealLookingIntegers                24
 OverloadedRecordDot          RecordDotSelector                  25
-OverloadedRecordUpdate       FieldUpdateDotSelector             26
+OverloadedRecordUpdate       FieldUpdateDotSelector             26 (see 25)
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   28
 PolyKinds                    ImplicitPolyKinds                  29
 RebindableSyntax             ImplicitUnPreludedOverloading      30
 RequiredTypeArguments        RequiredTypeParameters             31
 Strict                       ImplicitStrictParameters           32
-StrictData                   ImplicitStrictDataFields           33
+StrictData                   ImplicitStrictDataFields           33 (see 32)
 TemplateHaskell              Templates                          34
-TemplateHaskellQuotes        QuasiQuotedTemplates               35
+TemplateHaskellQuotes        QuasiQuotedTemplates               35 (see 34)
 TransformListComp            SQLSyntaxListComp                  36
 TypeAbstractions             ExplicitTypeParemeters             37
-TypeApplications             ExplicitTypeArguments              38
-TypeData                     DataLikeKindDecls                  39
+TypeApplications             ExplicitTypeArguments              38 (see 37)
+TypeData                     DataLikeKindDecls                  39 (see 3)
 TypeSynonymInstances         InstancesUseTypeSynonyms           40
 ===========================  ================================== ================
 
@@ -159,7 +159,7 @@ Reasons for renaming
    
    So, **the new name** ``AmbiguousTypes`` **is chosen.**
 
-#. see (40) for ``BangPatterns``
+#. see (32) for ``BangPatterns``
    
 #. *Current names:* ``DataKinds`` and ``TypeData``
 
@@ -199,7 +199,7 @@ Reasons for renaming
 
    So, **the new name** ``HomoTypedDuplicateFields`` **is chosen.**
 
-#. see (40) for ``DuplicateRecordFields``
+#. see (5) for ``DuplicateRecordFields``
 
 #. *Current name:* ``ExistentialQuantification``
 
@@ -319,7 +319,7 @@ Reasons for renaming
 
    So, **the new name** ``KindAnnotations`` **is chosen.**
 
-#. see (40) for ``LazyFieldAnnotations``
+#. see (32) for ``LazyFieldAnnotations``
 
 #. *Current name:* ``LinearTypes`` 
 
@@ -387,7 +387,7 @@ Reasons for renaming
 
    So, **the new name** ``FieldUpdateDotSelector`` **is chosen.**
 
-#. see (40) for ``OverloadedRecordUpdate``
+#. see (25) for ``OverloadedRecordUpdate``
 
 #. *Current name:* ``PatternGuards`` 
 
@@ -478,7 +478,7 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitLazyDataFields`` **is chosen.**
 
-#. see (40) for ``StrictData``
+#. see (32) for ``StrictData``
 
 #. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
 
@@ -494,7 +494,7 @@ Reasons for renaming
 
    So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
 
-#. see (40) for ``TemplateHaskellQuotes``
+#. see (34) for ``TemplateHaskellQuotes``
 
 #. *Current name:* ``TransformListComp`` 
 
@@ -523,9 +523,9 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitTypeArguments`` **is chosen.**
 
-#. see (40) for ``TypeApplications``
+#. see (37) for ``TypeApplications``
 
-#. see (40) for ``TypeData``
+#. see (3) for ``TypeData``
 
 #. *Current name:* ``TypeSynonymInstances`` 
 
