@@ -113,14 +113,15 @@ Strict                       ImplicitStrictParameters           32
 StrictData                   ImplicitStrictDataFields           33 (*see* 32)
 TemplateHaskell              Templates                          34
 TemplateHaskellQuotes        QuasiQuotedTemplates               35 (*see* 34)
-TransformListComp            SQLSyntaxListComp                  36
-TypeAbstractions             ExplicitTypeParemeters             37
-TypeApplications             ExplicitTypeArguments              38 (*see* 37)
-TypeData                     DataLikeKindDecls                  39 (*see* 3)
-TypeSynonymInstances         InstancesUseTypeSynonyms           40
+TraditionalRecordSyntax      Records                            36
+TransformListComp            SQLLikeListComp                    37
+TypeAbstractions             ExplicitTypeParemeters             38
+TypeApplications             ExplicitTypeArguments              39 (*see* 38)
+TypeData                     DataLikeKindDecls                  40 (*see* 3)
+TypeSynonymInstances         InstancesUseTypeSynonyms           41
 ===========================  ================================== ================
 
-This is 40 new extension names. Which is about 28% of all names.
+This is 41 new extension names. Which is about 29% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -498,6 +499,14 @@ Reasons for renaming
 
 #. see (34) for ``TemplateHaskellQuotes``
 
+#. *Current name:* ``TraditionalRecordSyntax`` 
+
+   It has a unclear name. Does esist Non-Traditional Record Syntax?
+   
+   The extesion is about allowing Records: to define and to use.
+
+   So, **the new name** ``Records`` **is chosen.**
+
 #. *Current name:* ``TransformListComp`` 
 
    It has a relative name. 
@@ -506,7 +515,7 @@ Reasons for renaming
    It is about adding a special syntax inside the list comprehensions,
    which looks like SQL syntax.
 
-   So, **the new name** ``SQLSyntaxListComp`` **is chosen.**
+   So, **the new name** ``SQLLikeListComp`` **is chosen.**
  
 #. *Current names:* ``TypeAbstractions`` and ``TypeApplications``
 
@@ -525,7 +534,7 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitTypeArguments`` **is chosen.**
 
-#. see (37) for ``TypeApplications``
+#. see (38) for ``TypeApplications``
 
 #. see (3) for ``TypeData``
 
