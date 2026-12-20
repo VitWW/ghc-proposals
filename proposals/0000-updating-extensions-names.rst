@@ -253,7 +253,7 @@ Reasons for renaming
 
 #. *Current name:* ``GADTSyntax`` 
 
-   It is a memorable name, but it is not self-explanatored.
+   The name is memorable, but not self-explanatory.
    It has a relative name. What syntax is for GADTs?
    
    The extension is about using type signatures for data and newtype declarations.
