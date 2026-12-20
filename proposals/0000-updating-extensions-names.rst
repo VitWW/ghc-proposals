@@ -100,7 +100,7 @@ OverloadedRecordUpdate       FieldUpdateDotSelector             16
 MagicHash                    HashSuffixedNames                  25
 MeaningfulMainReturn         ExitCodedMainReturn                17
 NamedDefaults                SpecifiedDefaultDecls              28
-NumDecimals                  RealLikeIntegers                   26
+NumDecimals                  RealLookingIntegers                26
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   18
 RebindableSyntax             ImplicitUnPreludedOverloading      19
@@ -463,9 +463,9 @@ Reasons for renaming
 
    It has unclear meanings, even though it is described quite directly, about "Num" class overloading.
    
-   The extension is about parsing RealFormatted literals in Scientific notation as Integers.
+   The extension is about parsing Real-Looking literals in Scientific notation as Integers.
 
-   So, **the new name** ``RealLikeIntegers`` **is chosen.**
+   So, **the new name** ``RealLookingIntegers`` **is chosen.**
    
 #. *Current name:* ``PatternGuards`` 
 
