@@ -73,6 +73,8 @@ We introduce new extension names and make the current ones synonyms.
 Reasons why the name is changed and why a new specific name is chosen 
 are described further.
 
+The table of new and current extension names in alphabetical order:
+
 ===========================  ================================== ================
 Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
