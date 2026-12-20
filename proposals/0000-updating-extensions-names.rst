@@ -109,6 +109,8 @@ RebindableSyntax             ImplicitUnPreludedOverloading      19
 RequiredTypeArguments        RequiredTypeParameters             20
 Strict                       ImplicitStrictParameters           21
 StrictData                   ImplicitStrictDataFields           21
+TemplateHaskell              Templates                          31
+TemplateHaskellQuotes        QuasiQuotedTemplates               31
 TransformListComp            SQLSyntaxListComp                  22
 TypeAbstractions             ExplicitTypeParemeters             23
 TypeApplications             ExplicitTypeArguments              23
@@ -116,7 +118,7 @@ TypeData                     DataLikeKindDecls                  2
 TypeSynonymInstances         InstancesUseTypeSynonyms           24
 ===========================  ================================== ================
 
-This is 37 new extension names. Which is about 26% of all names.
+This is 39 new extension names. Which is about 27% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -512,6 +514,21 @@ Reasons for renaming
    which forcefully make kinds to be polymorphic during inferring.
 
    So, **the new name** ``ImplicitPolyKinds`` **is chosen.**
+
+#. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
+
+   Both ``TemplateHaskell`` and ``TemplateHaskellQuotes`` 
+   have good names, but outdated, and
+   they overlap a bit with each other.
+   
+   ``TemplateHaskell`` is about allowing templates.
+
+   So, **the new name** ``Templates`` **is chosen.**
+
+   ``TemplateHaskellQuotes`` is about using quasi-qoutes for templates.
+
+   So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
+   
 
 Examples
 --------
