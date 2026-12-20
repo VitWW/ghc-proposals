@@ -79,11 +79,11 @@ The table of new and current extension names in alphabetical order:
 Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
 AllowAmbiguousTypes          AmbiguousTypes                     1
-BangPatterns                 StrictPatterns                     2 (see 32)
+BangPatterns                 StrictPatterns                     2 (*see* 32)
 DataKinds                    DataKindPromotions                 3
 DefaultSignatures            DefaultedClassMethods              4
 DisambiguateRecordFields     HomoTypedDuplicateFields           5
-DuplicateRecordFields        HeteroTypedDuplicateFields         6 (see 5)
+DuplicateRecordFields        HeteroTypedDuplicateFields         6 (*see* 5)
 ExistentialQuantification    ExistentialForAll                  7
 ExtendedDefaultRules         LiberalDefaultDecls                8
 ExtendedLiterals             SuffixedLiterals                   9
@@ -95,28 +95,28 @@ ImplicitStagePersistence     ImplicitMixedLevelsPersistence     14
 ImportShadowing              ImplicitShadowableImport           15
 InstanceSigs                 InstanceMethodSignatures           16
 KindSignatures               KindAnnotations                    17
-LazyFieldAnnotations         ExplicitLazyDataFields             18 (see 32)
+LazyFieldAnnotations         ExplicitLazyDataFields             18 (*see* 32)
 LinearTypes                  LinearConsumption                  19
 MagicHash                    HashSuffixedNames                  20
 MeaningfulMainReturn         ExitCodedMainReturn                21
-NamedDefaults                SpecifiedDefaultDecls              22
+NamedDefaults                SeparatedDefaultDecls              22
 NamedFieldPuns               RecordFieldsPuns                   23
 NumDecimals                  RealLookingIntegers                24
 OverloadedRecordDot          RecordDotSelector                  25
-OverloadedRecordUpdate       FieldUpdateDotSelector             26 (see 25)
+OverloadedRecordUpdate       FieldUpdateDotSelector             26 (*see* 25)
 PatternGuards                CaseGuards                         27
 PatternSynonyms              DataLikePatterns                   28
 PolyKinds                    ImplicitPolyKinds                  29
 RebindableSyntax             ImplicitUnPreludedOverloading      30
 RequiredTypeArguments        RequiredTypeParameters             31
 Strict                       ImplicitStrictParameters           32
-StrictData                   ImplicitStrictDataFields           33 (see 32)
+StrictData                   ImplicitStrictDataFields           33 (*see* 32)
 TemplateHaskell              Templates                          34
-TemplateHaskellQuotes        QuasiQuotedTemplates               35 (see 34)
+TemplateHaskellQuotes        QuasiQuotedTemplates               35 (*see* 34)
 TransformListComp            SQLSyntaxListComp                  36
 TypeAbstractions             ExplicitTypeParemeters             37
-TypeApplications             ExplicitTypeArguments              38 (see 37)
-TypeData                     DataLikeKindDecls                  39 (see 3)
+TypeApplications             ExplicitTypeArguments              38 (*see* 37)
+TypeData                     DataLikeKindDecls                  39 (*see* 3)
 TypeSynonymInstances         InstancesUseTypeSynonyms           40
 ===========================  ================================== ================
 
@@ -352,9 +352,9 @@ Reasons for renaming
 
    It has an unclear which default?
    
-   It is about allowing explicit specify classnames for in default declarations.
+   It is about allowing separated by a classnames default declarations.
 
-   So, **the new name** ``SpecifiedDefaultDecls`` **is chosen.**
+   So, **the new name** ``SeparatedDefaultDecls`` **is chosen.**
 
 #. *Current name:* ``NamedFieldPuns`` 
 
