@@ -137,7 +137,7 @@ old names are replaced with new ones without a synonym.
 But what to do with stable long-supported names?
 
 Not everyone knows, but ``GeneralizedNewtypeDeriving`` extension 
-has no one, but two names:
+has not one, but two names:
 
 - US-spelling with "Z" ``GeneralizedNewtypeDeriving`` since GHC 6.8.1.
 - British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
