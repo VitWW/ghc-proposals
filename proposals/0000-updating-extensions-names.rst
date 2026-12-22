@@ -273,7 +273,7 @@ Reasons for renaming
 #. *Current name:* ``GADTSyntax`` 
 
    The name is memorable, but not self-explanatory.
-   It has a relative name. What syntax is for GADTs?
+   It has a relative name and self-recursive. What syntax is for GADTs?
    
    The extension is about using type signatures for data and newtype declarations.
 
