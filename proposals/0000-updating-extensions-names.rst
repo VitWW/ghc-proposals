@@ -343,7 +343,7 @@ Reasons for renaming
 
 #. *Current name:* ``LinearTypes`` 
 
-   It is not about linear types.
+   It is not about linear types. Types are not "linear" in this extension.
    
    It is about linear consumption of functional parameters.
 
