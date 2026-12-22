@@ -52,7 +52,7 @@ And it is not about synonyms of patterns in the ``PatternSynonyms`` extension.
 
 Some related extension looks like unrelated!
 Is ``BangPatterns`` retated to ``Strict`` or not?
-And what about ``ImplicitStagePersistence`` and `ExplicitLevelImports```?
+And what about ``ImplicitStagePersistence`` and ``ExplicitLevelImports``?
 
 Some unrelated extension looks like related!
 For example ``OverloadedRecordDot`` and ``OverloadedStrings`` and many otheres.
