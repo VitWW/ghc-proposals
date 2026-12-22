@@ -474,7 +474,8 @@ Reasons for renaming
 
    It has a unclear name. Does exist Non-Standalone Kind Signatures?
    
-   The extesion is about explicit writing Kind Signatures.
+   The extesion is about explicit writing Kind Signatures. 
+   The better name would be a ``KindSignatures``, but it is already used name.
 
    So, **the new name** ``ExplicitKindSignatures`` **is chosen.**
 
