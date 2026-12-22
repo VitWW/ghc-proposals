@@ -493,11 +493,11 @@ Reasons for renaming
 
    So, **the new name** ``StrictPatterns`` **is chosen.**
    
-   ``Strict`` is about implicit strict function parameters.
+   ``Strict`` is about implicit making function parameters to be strict.
 
    So, **the new name** ``ImplicitStrictParameters`` **is chosen.**
 
-   ``StrictData`` is about implicit strict data fields.
+   ``StrictData`` is about implicit making data fields strict in parameters.
 
    So, **the new name** ``ImplicitStrictDataFields`` **is chosen.**
 
