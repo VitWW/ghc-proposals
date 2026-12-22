@@ -143,7 +143,7 @@ has not one, but two names:
 - British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
 
 This is because the British variant is not an additional extension, but
-US variant language extension has an alternate name: the British one.
+US variant language extension has **an alternate name**: *the British one.*
 
 Adding an alternate name means adding literally just 1 line of code in GHC.
 It is change ``extensionAlternateNames`` function at ``compiler/GHC/Driver/Flags.hs``
