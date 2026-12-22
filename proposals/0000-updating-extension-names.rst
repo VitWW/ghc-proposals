@@ -45,7 +45,7 @@ And what about ``TransformListComp``?
 Some extension names are duplicated!
 What is the difference between ``DisambiguateRecordFields`` and ``DuplicateRecordFields``?
 
-Some extension names have wrong terminology, which pollutes all the documentation!
+Some extension names have broken terminology, which pollutes all the documentation!
 Types are not linear in the ``LinearTypes`` extension!
 There is no existential quantifier ``exists a.`` / ``∃a.`` in the ``ExistentialQuantification`` extension!
 And it is not about synonyms of patterns in the ``PatternSynonyms`` extension.
