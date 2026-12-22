@@ -100,7 +100,7 @@ LazyFieldAnnotations         ExplicitLazyDataFields             19 (*see* 34)
 LinearTypes                  LinearConsumption                  20
 MagicHash                    HashSuffixedNames                  21
 MeaningfulMainReturn         ExitCodedMainReturn                22
-NamedDefaults                SeparatedDefaultDecls              23
+NamedDefaults                ClassSpecializedDefaultDecls       23
 NamedFieldPuns               RecordFieldsPuns                   24
 NumDecimals                  RealLookingIntegers                25
 OverloadedRecordDot          RecordDotSelect                    26
@@ -362,9 +362,9 @@ Reasons for renaming
 
    It has an unclear which default?
    
-   It is about allowing separated by a classnames default declarations.
+   It is about allowing specialized by a classnames default declarations.
 
-   So, **the new name** ``SeparatedDefaultDecls`` **is chosen.**
+   So, **the new name** ``ClassSpecializedDefaultDecls`` **is chosen.**
 
 #. *Current name:* ``NamedFieldPuns`` 
 
