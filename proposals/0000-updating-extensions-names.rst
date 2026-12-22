@@ -190,7 +190,7 @@ Reasons for renaming
 
 #. *Current name:* ``DefaultSignatures``
 
-   It is not about signatures of ``default``declarations.
+   It is not about signatures of ``default`` declarations.
    
    It is about the default realization of a class method, 
    with specific signatures, marked with the ``default`` keyword.
