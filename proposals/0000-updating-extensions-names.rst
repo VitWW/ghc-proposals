@@ -616,7 +616,7 @@ Additional cost is to change the documentation.
 Backward Compatibility
 ----------------------
 
-No breakage, as the new syntax is only enabled with the extension.
+No breakage. Old names remain valid and not even deprecated.
 
 
 Alternatives
