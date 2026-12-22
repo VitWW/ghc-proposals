@@ -150,7 +150,15 @@ This proposal suggests adding extension alternate names to current names.
 And for GHC 10.+ versions in Stage 2, names will be swapped,
 Old names will become alternate names to new names.
 
-The only place in the documentation where old names are used - 
+User Guide Documentation Cleaning
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+User Guide Documentation should be cleaned from old names 
+(and sometimes from old terminology).
+
+And we should replace old extension names to new extension names in GHC documentaion.
+
+The only place in the documentation where old names are used is 
 in the description of such an extension as a synonym.
 
 Reasons for renaming
