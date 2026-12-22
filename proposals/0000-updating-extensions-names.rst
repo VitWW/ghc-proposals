@@ -110,7 +110,7 @@ PatternSynonyms              DataLikePatterns                   29
 PolyKinds                    ImplicitPolyKinds                  30
 RebindableSyntax             ImplicitUnPreludedOverloading      31
 RequiredTypeArguments        RequiredTypeParameters             32
-Safe                         SafeModuleSafety                   33
+Safe                         SafeModuleGuarantee                33
 StandaloneKindSignatures     ExplicitKindSignatures             34
 Strict                       ImplicitStrictParameters           35
 StrictData                   ImplicitStrictDataFields           36 (*see* 35)
@@ -118,12 +118,12 @@ TemplateHaskell              Templates                          37
 TemplateHaskellQuotes        QuasiQuotedTemplates               38 (*see* 37)
 TraditionalRecordSyntax      Records                            39
 TransformListComp            SQLLikeListComp                    40
-Trustworthy                  TrustedModuleSafety                41 (*see* 33)
+Trustworthy                  TrustedModuleGuarantee             41 (*see* 33)
 TypeAbstractions             ExplicitTypeParemeters             42
 TypeApplications             ExplicitTypeArguments              43 (*see* 42)
 TypeData                     DataLikeKindDecls                  44 (*see* 3)
 TypeSynonymInstances         InstanceUseTypeSynonyms            45
-Unsafe                       UnsafeModuleSafety                 46 (*see* 33)
+Unsafe                       UnsafeModuleGuarantee              46 (*see* 33)
 ===========================  ================================== ================
 
 This is 46 new extension names. Which is about 32% of all names.
@@ -477,17 +477,17 @@ Reasons for renaming
 
    All 3 names are short, but they looks unrelated with unclear meaning.
    
-   ``Safe`` is about "Safe" module safety.
+   ``Safe`` is about "Safe" module guarantee.
 
-   So, **the new name** ``SafeModuleSafety`` **is chosen.**
+   So, **the new name** ``SafeModuleGuarantee`` **is chosen.**
 
-   ``Trustworthy`` is about "Trusted" module safety.
+   ``Trustworthy`` is about "Trusted" module guarantee.
 
-   So, **the new name** ``TrustedModuleSafety`` **is chosen.**
+   So, **the new name** ``TrustedModuleGuarantee`` **is chosen.**
 
-   ``Unsafe`` "Unsafe" module safety.
+   ``Unsafe`` "Unsafe" module guarantee.
 
-   So, **the new name** ``UnsafeModuleSafety`` **is chosen.**
+   So, **the new name** ``UnsafeModuleGuarantee`` **is chosen.**
 
 #. *Current name:* ``StandaloneKindSignatures`` 
 
