@@ -527,7 +527,7 @@ Reasons for renaming
 
 #. *Current name:* ``TraditionalRecordSyntax`` 
 
-   It has a unclear name. Does esist Non-Traditional Record Syntax?
+   It has a unclear name. Does exist Non-Traditional Record Syntax?
    
    The extesion is about allowing Records: to define and to use.
 
