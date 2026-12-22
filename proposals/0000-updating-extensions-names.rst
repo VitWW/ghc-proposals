@@ -472,7 +472,7 @@ Reasons for renaming
 
 #. *Current name:* ``StandaloneKindSignatures`` 
 
-   It has a unclear name. Does esist Non-Standalone Kind Signatures?
+   It has a unclear name. Does exist Non-Standalone Kind Signatures?
    
    The extesion is about explicit writing Kind Signatures.
 
