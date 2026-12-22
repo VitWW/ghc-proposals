@@ -247,7 +247,7 @@ Reasons for renaming
 #. *Current name:* ``FieldSelectors`` 
 
    It is a good name.
-   But it looks unrelated to ``*Record*`` extensions.
+   But it looks unrelated to ``Record*`` extensions.
 
    So, **the new name** ``RecordFieldSelectors`` **is chosen.**
    
