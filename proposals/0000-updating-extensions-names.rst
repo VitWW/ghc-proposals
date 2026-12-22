@@ -79,7 +79,7 @@ The table of new and current extension names in alphabetical order:
 Current Extension name       New Extension name                 Reason number
 ===========================  ================================== ================
 AllowAmbiguousTypes          AmbiguousTypes                     1
-BangPatterns                 StrictPatterns                     2 (*see* 34)
+BangPatterns                 StrictPatterns                     2 (*see* 35)
 DataKinds                    DataKindPromotion                  3
 DefaultSignatures            DefaultedClassMethods              4
 DisambiguateRecordFields     HomoTypedDuplicateRecFields        5
@@ -96,7 +96,7 @@ ImplicitStagePersistence     ImplicitMixedLevelsPersistence     15
 ImportShadowing              ImplicitShadowableImport           16
 InstanceSigs                 InstanceMethodSignatures           17
 KindSignatures               KindAnnotations                    18
-LazyFieldAnnotations         ExplicitLazyDataFields             19 (*see* 34)
+LazyFieldAnnotations         ExplicitLazyDataFields             19 (*see* 35)
 LinearTypes                  LinearConsumption                  20
 MagicHash                    HashSuffixedNames                  21
 MeaningfulMainReturn         ExitCodedMainReturn                22
@@ -110,17 +110,20 @@ PatternSynonyms              DataLikePatterns                   29
 PolyKinds                    ImplicitPolyKinds                  30
 RebindableSyntax             ImplicitUnPreludedOverloading      31
 RequiredTypeArguments        RequiredTypeParameters             32
-StandaloneKindSignatures     ExplicitKindSignatures             33
-Strict                       ImplicitStrictParameters           34
-StrictData                   ImplicitStrictDataFields           35 (*see* 34)
-TemplateHaskell              Templates                          36
-TemplateHaskellQuotes        QuasiQuotedTemplates               37 (*see* 36)
-TraditionalRecordSyntax      Records                            38
-TransformListComp            SQLLikeListComp                    39
-TypeAbstractions             ExplicitTypeParemeters             40
-TypeApplications             ExplicitTypeArguments              41 (*see* 40)
-TypeData                     DataLikeKindDecls                  42 (*see* 3)
-TypeSynonymInstances         InstanceUseTypeSynonyms            43
+Safe                         ModuleSafe                         33
+StandaloneKindSignatures     ExplicitKindSignatures             34
+Strict                       ImplicitStrictParameters           35
+StrictData                   ImplicitStrictDataFields           36 (*see* 35)
+TemplateHaskell              Templates                          37
+TemplateHaskellQuotes        QuasiQuotedTemplates               38 (*see* 37)
+TraditionalRecordSyntax      Records                            39
+TransformListComp            SQLLikeListComp                    40
+Trustworthy                  ModuleTrusted                      41 (*see* 33)
+TypeAbstractions             ExplicitTypeParemeters             42
+TypeApplications             ExplicitTypeArguments              43 (*see* 42)
+TypeData                     DataLikeKindDecls                  44 (*see* 3)
+TypeSynonymInstances         InstanceUseTypeSynonyms            45
+Unsafe                       ModuleUnsafe                       46 (*see* 33)
 ===========================  ================================== ================
 
 This is 43 new extension names. Which is about 30% of all names.
@@ -172,7 +175,7 @@ Reasons for renaming
    
    So, **the new name** ``AmbiguousTypes`` **is chosen.**
 
-#. see (34) for ``BangPatterns``
+#. see (35) for ``BangPatterns``
    
 #. *Current names:* ``DataKinds`` and ``TypeData``
 
@@ -339,7 +342,7 @@ Reasons for renaming
 
    So, **the new name** ``KindAnnotations`` **is chosen.**
 
-#. see (34) for ``LazyFieldAnnotations``
+#. see (35) for ``LazyFieldAnnotations``
 
 #. *Current name:* ``LinearTypes`` 
 
@@ -470,6 +473,28 @@ Reasons for renaming
    
    (see Alternative)
 
+#. *Current names:* ``Safe``, ``Trustworthy`` and ``Unsafe``
+
+   Both ``TypeAbstractions`` and ``TypeApplications`` 
+   have unclear meanings and
+   they overlap a bit with each other.
+   Additionally, it is unclear what "abstractions" means.
+   
+   ``Safe`` is about explicit writing types 
+   as function parameters.
+
+   So, **the new name** ``SafeModule`` **is chosen.**
+
+   ``Trustworthy``  is about explicit writing types 
+   as function arguments.
+
+   So, **the new name** ``TrustedModule`` **is chosen.**
+
+   ``Unsafe``  is about explicit writing types 
+   as function arguments.
+
+   So, **the new name** ``UnsafeModule`` **is chosen.**
+
 #. *Current name:* ``StandaloneKindSignatures`` 
 
    It has a unclear name. Does exist Non-Standalone Kind Signatures?
@@ -507,7 +532,7 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitLazyDataFields`` **is chosen.**
 
-#. see (34) for ``StrictData``
+#. see (35) for ``StrictData``
 
 #. *Current names:* ``TemplateHaskell`` and ``TemplateHaskellQuotes``
 
@@ -523,7 +548,7 @@ Reasons for renaming
 
    So, **the new name** ``QuasiQuotedTemplates`` **is chosen.**
 
-#. see (36) for ``TemplateHaskellQuotes``
+#. see (37) for ``TemplateHaskellQuotes``
 
 #. *Current name:* ``TraditionalRecordSyntax`` 
 
@@ -542,6 +567,8 @@ Reasons for renaming
    which looks like SQL syntax.
 
    So, **the new name** ``SQLLikeListComp`` **is chosen.**
+
+#. see (33) for ``Trustworthy``
  
 #. *Current names:* ``TypeAbstractions`` and ``TypeApplications``
 
@@ -560,7 +587,7 @@ Reasons for renaming
 
    So, **the new name** ``ExplicitTypeArguments`` **is chosen.**
 
-#. see (40) for ``TypeApplications``
+#. see (42) for ``TypeApplications``
 
 #. see (3) for ``TypeData``
 
@@ -582,6 +609,7 @@ Reasons for renaming
 
    So, **the new name** ``InstanceUseTypeSynonyms`` **is chosen.**
    
+#. see (33) for ``Unsafe``
 
 Examples
 --------
