@@ -34,11 +34,11 @@ GHC supports 136 extensions (which are described in
 - ``StringInterpolation``
 
 Some extension names are meaningful! About 2/3 of all extension names.
-If someone wakes me at 3 AM and asks me what extension ``ApplicativeDo`` means,
-I reply that it is allowing a ``do`` syntax for ``Applicative``, not for ``Monad``.
+If someone wakes me up at 3 AM and asks me what extension ``ApplicativeDo`` means,
+I reply that it allows a ``do`` syntax for ``Applicative``, not for ``Monad``.
 
 Some extension names are meaningless!
-If someone wakes me at 3 AM and asks me what the extension ``TypeAbstractions`` means,
+If someone awakes me up at 3 AM and asks me what the extension ``TypeAbstractions`` means,
 I reply that it is "some abstraction" over type, so maybe this is about **Kinds**.
 And what about ``TransformListComp``?
 
