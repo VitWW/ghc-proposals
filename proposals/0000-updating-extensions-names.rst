@@ -476,16 +476,17 @@ Reasons for renaming
 #. *Current names:* ``Safe``, ``Trustworthy`` and ``Unsafe``
 
    All 3 names are short, but they looks unrelated with unclear meaning.
+   What is safe or unsafe, and what is trustworthy?
    
-   ``Safe`` is about "Safe" module guarantee.
+   ``Safe`` is about "Safe" level module guarantee.
 
    So, **the new name** ``SafeModuleGuarantee`` **is chosen.**
 
-   ``Trustworthy`` is about "Trusted" module guarantee.
+   ``Trustworthy`` is about "Trusted" level module guarantee.
 
    So, **the new name** ``TrustedModuleGuarantee`` **is chosen.**
 
-   ``Unsafe`` "Unsafe" module guarantee.
+   ``Unsafe`` is about "Unsafe" level module guarantee.
 
    So, **the new name** ``UnsafeModuleGuarantee`` **is chosen.**
 
