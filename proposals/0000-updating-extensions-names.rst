@@ -178,7 +178,7 @@ Reasons for renaming
 
    Both ``DataKinds`` and ``TypeData`` have unclear meanings and
    they overlap a bit with each other.
-   They also look unrelated.
+   They also look unrelated by kinds.
    
    ``DataKinds`` is about promotion ``data`` to kinds.
 
