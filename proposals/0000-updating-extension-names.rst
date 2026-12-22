@@ -33,7 +33,7 @@ GHC supports 136 extensions (which are described in
 - ``QualifiedStrings``
 - ``StringInterpolation``
 
-Some extension names are meaningful!
+Some extension names are meaningful! About 2/3 of all extension names.
 If someone wakes me at 3 AM and asks me what extension ``ApplicativeDo`` means,
 I reply that it is allowing a ``do`` syntax for ``Applicative``, not for ``Monad``.
 
