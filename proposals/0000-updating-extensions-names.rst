@@ -110,7 +110,7 @@ PatternSynonyms              DataLikePatterns                   29
 PolyKinds                    ImplicitPolyKinds                  30
 RebindableSyntax             ImplicitUnPreludedOverloading      31
 RequiredTypeArguments        RequiredTypeParameters             32
-Safe                         ModuleSafe                         33
+Safe                         SafeModuleSafety                   33
 StandaloneKindSignatures     ExplicitKindSignatures             34
 Strict                       ImplicitStrictParameters           35
 StrictData                   ImplicitStrictDataFields           36 (*see* 35)
@@ -118,15 +118,15 @@ TemplateHaskell              Templates                          37
 TemplateHaskellQuotes        QuasiQuotedTemplates               38 (*see* 37)
 TraditionalRecordSyntax      Records                            39
 TransformListComp            SQLLikeListComp                    40
-Trustworthy                  ModuleTrusted                      41 (*see* 33)
+Trustworthy                  TrustedModuleSafety                41 (*see* 33)
 TypeAbstractions             ExplicitTypeParemeters             42
 TypeApplications             ExplicitTypeArguments              43 (*see* 42)
 TypeData                     DataLikeKindDecls                  44 (*see* 3)
 TypeSynonymInstances         InstanceUseTypeSynonyms            45
-Unsafe                       ModuleUnsafe                       46 (*see* 33)
+Unsafe                       UnsafeModuleSafety                 46 (*see* 33)
 ===========================  ================================== ================
 
-This is 43 new extension names. Which is about 30% of all names.
+This is 46 new extension names. Which is about 32% of all names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -475,25 +475,19 @@ Reasons for renaming
 
 #. *Current names:* ``Safe``, ``Trustworthy`` and ``Unsafe``
 
-   Both ``TypeAbstractions`` and ``TypeApplications`` 
-   have unclear meanings and
-   they overlap a bit with each other.
-   Additionally, it is unclear what "abstractions" means.
+   All 3 names are short, but they looks unrelated with unclear meaning.
    
-   ``Safe`` is about explicit writing types 
-   as function parameters.
+   ``Safe`` is about "Safe" module safety.
 
-   So, **the new name** ``SafeModule`` **is chosen.**
+   So, **the new name** ``SafeModuleSafety`` **is chosen.**
 
-   ``Trustworthy``  is about explicit writing types 
-   as function arguments.
+   ``Trustworthy`` is about "Trusted" module safety.
 
-   So, **the new name** ``TrustedModule`` **is chosen.**
+   So, **the new name** ``TrustedModuleSafety`` **is chosen.**
 
-   ``Unsafe``  is about explicit writing types 
-   as function arguments.
+   ``Unsafe`` "Unsafe" module safety.
 
-   So, **the new name** ``UnsafeModule`` **is chosen.**
+   So, **the new name** ``UnsafeModuleSafety`` **is chosen.**
 
 #. *Current name:* ``StandaloneKindSignatures`` 
 
