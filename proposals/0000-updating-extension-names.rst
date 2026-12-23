@@ -69,7 +69,46 @@ Even though this proposal looks controversial, it is quite minimalistic.
 Proposed Change Specification
 -----------------------------
 
-We introduce new extension names and make the current ones synonyms.
+We introduce new extension names, which are synonyms to the current extension names.
+
+Lightweight changes in GHC
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In fresh implemented or not-yet-implemented extensions
+old names are replaced with new ones without a synonym.
+
+But what to do with stable long-supported names?
+
+Not everyone knows, but ``GeneralizedNewtypeDeriving`` extension 
+has not one, but two names:
+
+- US-spelling with "Z" ``GeneralizedNewtypeDeriving`` since GHC 6.8.1.
+- British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
+
+This is because the British variant is not an additional extension, but
+US variant language extension has **an alternate name**: *the British one.*
+
+Adding an alternate name means adding literally just 1 line of code in GHC.
+It is change ``extensionAlternateNames`` function at ``compiler/GHC/Driver/Flags.hs``
+
+This proposal suggests adding extension alternate names to current names.
+
+And for GHC 10.+ versions in Stage 2, names will be swapped,
+Old names will become alternate names to new names.
+
+User Guide Documentation Cleaning
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+User Guide Documentation should be cleaned from old names 
+(and sometimes from old terminology).
+
+And we should replace old extension names to new extension names in GHC documentaion.
+
+The only place in the documentation where old names are used is 
+in the description of such an extension as a synonym.
+
+Table of current and new names
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Reasons why the name is changed and why a new specific name is chosen 
 are described further.
@@ -128,42 +167,6 @@ Unsafe                       UnsafeModuleGuarantee              46 (*see* 33)
 ===========================  ================================== ================
 
 This is 46 new extension names. Which is about 32% of all names.
-
-Lightweight changes in GHC
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-In fresh implemented or not-yet-implemented extensions
-old names are replaced with new ones without a synonym.
-
-But what to do with stable long-supported names?
-
-Not everyone knows, but ``GeneralizedNewtypeDeriving`` extension 
-has not one, but two names:
-
-- US-spelling with "Z" ``GeneralizedNewtypeDeriving`` since GHC 6.8.1.
-- British-spelling with "S" ``GeneralisedNewtypeDeriving`` since GHC 8.6.1.
-
-This is because the British variant is not an additional extension, but
-US variant language extension has **an alternate name**: *the British one.*
-
-Adding an alternate name means adding literally just 1 line of code in GHC.
-It is change ``extensionAlternateNames`` function at ``compiler/GHC/Driver/Flags.hs``
-
-This proposal suggests adding extension alternate names to current names.
-
-And for GHC 10.+ versions in Stage 2, names will be swapped,
-Old names will become alternate names to new names.
-
-User Guide Documentation Cleaning
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-User Guide Documentation should be cleaned from old names 
-(and sometimes from old terminology).
-
-And we should replace old extension names to new extension names in GHC documentaion.
-
-The only place in the documentation where old names are used is 
-in the description of such an extension as a synonym.
 
 Reasons for renaming
 ~~~~~~~~~~~~~~~~~~~~~~
