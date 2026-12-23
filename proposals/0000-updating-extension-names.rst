@@ -414,9 +414,9 @@ Reasons for renaming
 
 #. *Current name:* ``PatternGuards`` 
 
-   It has an unclear name. What is the pattern in this guard?
+   It has nothing common with guards (boolean-like expressions)?
    
-   It is about allowing transformation pattern in case altenatives.
+   It is about allowing transformation before pattern-mathcing in case altenatives.
 
    So, **the new name** ``CasePatterns`` **is chosen.**
 
