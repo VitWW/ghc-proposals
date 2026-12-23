@@ -69,7 +69,7 @@ Even though this proposal looks controversial, it is quite minimalistic.
 Proposed Change Specification
 -----------------------------
 
-We introduce new extension names, which are synonyms to the current extension names.
+We introduce new extension names, which become synonyms to the current extension names.
 
 Lightweight changes in GHC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
