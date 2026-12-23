@@ -44,6 +44,102 @@ But it has plenty of **unresolved questions**.
 This proposal resolves them and makes it a bit easier to implement 
 the 42nd Proposal more easily and clearly.
 
+Original Motivation
+~~~~~~~~~~~~~~~~~~~~
+
+Pattern synonyms can have type signatures expressing the constraints *required*
+to match and the constraints *provided* by matching. These signatures seem to
+express the types involved in pattern matching quite well.
+
+*Bidirectional* patterns add another feature: they allow the pattern synonym to
+be used to *construct* values using a definition provided in a `where` clause.
+Unfortunately, it seems somewhat less attention was paid to the typing need of
+this element. Today, the "smart constructor" defined in the `where` clause is
+given the same type signature as the pattern, and the *union* of the required
+and provided constraints. This turns out to be wrong in both directions.
+
+The documentation on pattern synonyms offers one direction this is wrong:
+something like numeric literal pattern matching. To use a numeric literal
+as a *value*, the desired type must be an instance of `Num`. To use it in
+a *pattern*, the desired type must be an instance of both `Num` and `Eq`.
+It is impossible to express such requirements with pattern synonyms. Suppose
+we wanted to name numbers, like `Zero`.
+
+.. code-block:: haskell
+
+    pattern Zero :: (Num a, Eq a) => a
+    pattern Zero <- ((== 0) -> True)
+      where
+        Zero = 0
+
+The trouble in this case is that the `Eq` constraint from the pattern
+"infects" the constructor. So if I have a number type I can't test for
+equality, I can't use `Zero` to construct it.
+
+One good example in the other direction is provided by Edward Yang's `nf`
+package, where we have
+
+.. code-block:: haskell
+
+    newtype NF a = UnsafeNF a
+
+    makeNF :: NFData a => a -> NF a
+    makeNF a = a `deepseq` UnsafeNF a
+
+    getNF :: NF a -> a
+    getNF (MkNF a) = a
+
+We have a pattern synonym `NF` to work with this type conveniently.
+
+.. code-block:: haskell
+
+    pattern NF :: NFData a => a -> NF a
+    pattern NF a <- UnsafeNF a where
+      NF a = a `deepseq` UnsafeNF a
+
+The smart constructor `NF` has exactly the right type (the same as `makeNF`).
+But the pattern synonym has an overly stringent "requires" constraint.
+We have absolutely no need for any constraints when matching, but we are
+forced to include an `NFData` constraint there to allow the smart constructor
+to get it.
+
+Allow a type signature for the construction function in a bidirectional
+pattern synonym to appear within the same `where` clause:
+
+.. code-block:: haskell
+
+    pattern Zero :: (Num a, Eq a) => a
+    pattern Zero <- ((== 0) -> True)
+      where
+        Zero :: Num a => a
+        Zero = 0
+
+    pattern NF :: a -> NF a
+    pattern NF a <- UnsafeNF a where
+      NF :: NFData a => a -> NF a
+      NF a = a `deepseq` UnsafeNF a
+
+The type signature for the construction function must be the same as the
+pattern signature, except for its constraints. Whereas Peyton Jones suggested
+that the constraints provided by the pattern should be implied by the
+constraints on the constructor, we do not make such a demand; in rare cases it
+can be invaluable to violate it. For example, we could write
+
+.. code-block:: haskell
+
+    pattern TR :: () => Typeable a => TypeRep a -> SomeTypeRep
+    pattern TR t <- ... where
+      TR :: TypeRep a -> SomeTypeRep
+      TR t = ...
+
+using the ``withTypeable`` function to obtain the necessary ``Typeable``
+dictionary.
+
+When the construction function has no signature, there are several possible
+options, none of which is perfect. For the sake of compatibility with GHC 8.0
+and 8.2, the default will continue to be the pattern signature with the union
+of the provided and required pattern constraints.
+
 Unpinned Pattern-Synonyms Signatures from declaration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
