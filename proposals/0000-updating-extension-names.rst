@@ -418,7 +418,7 @@ Reasons for renaming
 
 #. *Current name:* ``PatternGuards`` 
 
-   It has nothing common with guards (boolean-like expressions)?
+   It has nothing common with guards (boolean-like expressions).
    
    It is about allowing transformation before pattern-mathcing in case altenatives.
 
