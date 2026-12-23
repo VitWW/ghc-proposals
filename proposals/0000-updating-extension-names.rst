@@ -105,7 +105,7 @@ NamedFieldPuns               RecordFieldsPuns                   24
 NumDecimals                  RealLookingIntegers                25
 OverloadedRecordDot          RecordDotSelect                    26
 OverloadedRecordUpdate       RecordDotUpdate                    27 (*see* 26)
-PatternGuards                CaseGuards                         28
+PatternGuards                CasePatterns                       28
 PatternSynonyms              DataLikePatterns                   29
 PolyKinds                    ImplicitPolyKinds                  30
 RebindableSyntax             ImplicitUnPreludedOverloading      31
@@ -416,9 +416,9 @@ Reasons for renaming
 
    It has an unclear name. What is the pattern in this guard?
    
-   It is about allowing guards in case altenatives.
+   It is about allowing transformation pattern in case altenatives.
 
-   So, **the new name** ``CaseGuards`` **is chosen.**
+   So, **the new name** ``CasePatterns`` **is chosen.**
 
 #. *Current name:* ``PatternSynonyms`` 
 
